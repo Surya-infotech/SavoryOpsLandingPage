@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { NavLink } from 'react-router-dom';
-import Flag from 'react-world-flags';
+import Flag from '../../components/CountryFlag';
 import PhoneInput, { isValidPhoneNumber, parsePhoneNumber } from "react-phone-number-input";
 import 'react-phone-number-input/style.css';
 import StorefrontIcon from '@mui/icons-material/Storefront';

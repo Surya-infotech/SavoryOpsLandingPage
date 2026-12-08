@@ -482,6 +482,8 @@ const SystemEcosystem = ({ title, subtitle, showBadge = true }) => {
                   <img
                     src={currentModule.image}
                     alt={currentModule.name}
+                    loading="lazy"
+                    decoding="async"
                     style={{
                       width: '100%',
                       height: '240px',

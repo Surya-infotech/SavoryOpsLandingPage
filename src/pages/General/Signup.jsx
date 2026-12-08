@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import PhoneInput, { isValidPhoneNumber } from "react-phone-number-input";
 import 'react-phone-number-input/style.css';
 import { NavLink } from 'react-router-dom';
-import Flag from 'react-world-flags';
+import Flag from '../../components/CountryFlag';
 import { useLanguage } from '../../context/LanguageContext';
 import { getLanguageOptions } from '../../constants/languages';
 import { useAppSettings } from '../../context/AppSettingsContext.jsx';

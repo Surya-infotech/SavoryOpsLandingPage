@@ -1,20 +1,22 @@
+import { Suspense, lazy } from 'react';
 import { Box } from '@mui/material';
 import { useAppSettings } from '../context/AppSettingsContext.jsx';
 import SEOHead from '../components/SEO/SEOHead';
-import Benefits from '../components/HomeSections/Benefits';
-import CTA from '../components/CTA';
-import ContactUs from './ContactUs';
-import Features from '../components/HomeSections/Features';
-import SystemEcosystem from '../components/HomeSections/SystemEcosystem';
 import Hero from '../components/HomeSections/Hero';
-import OrderTypes from '../components/HomeSections/OrderTypes';
-import Reports from '../components/HomeSections/Reports';
-import EmployeeRoles from '../components/HomeSections/EmployeeRoles';
-import AppDownloads from '../components/HomeSections/AppDownloads';
-import Languages from '../components/HomeSections/Languages';
-import FreeSoftware from '../components/HomeSections/FreeSoftware';
-import HomeFAQ from '../components/HomeSections/HomeFAQ';
-import Reviews from '../components/HomeSections/Reviews';
+import SystemEcosystem from '../components/HomeSections/SystemEcosystem';
+
+const Features = lazy(() => import('../components/HomeSections/Features'));
+const OrderTypes = lazy(() => import('../components/HomeSections/OrderTypes'));
+const Reports = lazy(() => import('../components/HomeSections/Reports'));
+const EmployeeRoles = lazy(() => import('../components/HomeSections/EmployeeRoles'));
+const Benefits = lazy(() => import('../components/HomeSections/Benefits'));
+const FreeSoftware = lazy(() => import('../components/HomeSections/FreeSoftware'));
+const Languages = lazy(() => import('../components/HomeSections/Languages'));
+const AppDownloads = lazy(() => import('../components/HomeSections/AppDownloads'));
+const HomeFAQ = lazy(() => import('../components/HomeSections/HomeFAQ'));
+const Reviews = lazy(() => import('../components/HomeSections/Reviews'));
+const ContactUs = lazy(() => import('./ContactUs'));
+const CTA = lazy(() => import('../components/CTA'));
 
 const Home = () => {
   const { softwareName } = useAppSettings();
@@ -36,23 +38,25 @@ const Home = () => {
       />
       <Hero />
       <SystemEcosystem />
-      <Features />
-      <OrderTypes />
-      <Reports />
-      <EmployeeRoles />
-      <Benefits />
-      <FreeSoftware />
-      <Languages />
-      <AppDownloads />
-      <HomeFAQ />
-      <Reviews />
-      <ContactUs />
-      <Box id="cta" className="home-cta">
-        <CTA
-          title="Ready to Transform Your Restaurant?"
-          description={`Empower your business with ${softwareName} — the modern cloud operating system built for effortless operations`}
-        />
-      </Box>
+      <Suspense fallback={null}>
+        <Features />
+        <OrderTypes />
+        <Reports />
+        <EmployeeRoles />
+        <Benefits />
+        <FreeSoftware />
+        <Languages />
+        <AppDownloads />
+        <HomeFAQ />
+        <Reviews />
+        <ContactUs />
+        <Box id="cta" className="home-cta">
+          <CTA
+            title="Ready to Transform Your Restaurant?"
+            description={`Empower your business with ${softwareName} — the modern cloud operating system built for effortless operations`}
+          />
+        </Box>
+      </Suspense>
     </Box>
   );
 };

@@ -180,6 +180,8 @@ const Hero = () => {
                 <img
                   src="/images/hero-platform.jpg"
                   alt="SavoryOps Cloud Restaurant Management Operating System"
+                  decoding="async"
+                  fetchPriority="high"
                   style={{
                     width: '100%',
                     maxWidth: '100%',

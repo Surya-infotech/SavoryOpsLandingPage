@@ -1,6 +1,6 @@
 import { Language as LanguageIcon } from '@mui/icons-material';
 import { Box, Chip, Container, Typography } from '@mui/material';
-import Flag from 'react-world-flags';
+import Flag from '../CountryFlag';
 import { getLanguageOptions } from '../../constants/languages';
 
 const Languages = () => {
