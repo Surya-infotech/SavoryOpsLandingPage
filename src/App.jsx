@@ -6,11 +6,11 @@ import Navigation from './components/Navigation';
 import ScrollToTopButton from './components/ScrollToTop';
 import { LanguageProvider } from './context/LanguageContext.jsx';
 import { useAppSettings } from './context/AppSettingsContext.jsx';
+import Home from './pages/Home';
+import ContactUs from './pages/ContactUs';
 import './styles/main.scss';
 
-const Home = lazy(() => import('./pages/Home'));
 const AboutUs = lazy(() => import('./pages/AboutUs'));
-const ContactUs = lazy(() => import('./pages/ContactUs'));
 const DataDeletionPolicy = lazy(() => import('./pages/DataDeletionPolicy'));
 const FAQPage = lazy(() => import('./pages/FAQPage'));
 const FeaturesPage = lazy(() => import('./pages/FeaturesPage'));

@@ -380,6 +380,7 @@ const Navigation = () => {
             <Button
               component={Link}
               to="/features"
+              onMouseEnter={() => import('../pages/FeaturesPage')}
               className={`nav-link ${isFeaturesActive ? 'active' : ''}`}
             >
               Features
@@ -389,6 +390,7 @@ const Navigation = () => {
             <Button
               component={Link}
               to="/pricing"
+              onMouseEnter={() => import('../pages/Pricing')}
               className={`nav-link ${isPricingActive ? 'active' : ''}`}
             >
               Pricing
