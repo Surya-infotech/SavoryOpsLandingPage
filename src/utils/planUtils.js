@@ -95,7 +95,8 @@ const MODULE_DISPLAY_NAMES = {
   coupon: 'Coupons & Discounts',
   membership: 'Membership System',
   rewards: 'Loyalty & Rewards',
-  giftcoupon: 'Gift Coupons',
+  giftcards: 'Gift Cards',
+  cashback: 'Cashback & Wallet',
   tablereservation: 'Table Reservation',
 };
 
@@ -244,6 +245,7 @@ export const COMPARISON_MODULE_DEFS = [
   { key: 'coupon', name: 'Coupons & Discounts' },
   { key: 'membership', name: 'Membership System' },
   { key: 'rewards', name: 'Loyalty & Rewards' },
-  { key: 'giftcoupon', name: 'Gift Coupons' },
+  { key: 'giftcards', name: 'Gift Cards' },
+  { key: 'cashback', name: 'Cashback & Wallet' },
   { key: 'tablereservation', name: 'Table Reservation' },
 ];
