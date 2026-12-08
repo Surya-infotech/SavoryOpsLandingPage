@@ -49,7 +49,7 @@ const TRADITIONAL_CHINESE_SUBTAGS = new Set(['hant', 'tw', 'hk', 'mo']);
  * Maps a BCP-47 browser locale (e.g. 'pt-BR', 'zh-TW', 'fr-FR') to a supported language name.
  * Returns null when the locale is not supported by the application.
  */
-export const mapBrowserLocaleToLanguage = (locale) => {
+const mapBrowserLocaleToLanguage = (locale) => {
     if (!locale) return null;
     const normalized = String(locale).trim().replace(/_/g, '-').toLowerCase();
     if (!normalized) return null;

@@ -19,15 +19,16 @@ const emptyGeneralSetting = {
 
 export const AppSettingsProvider = ({ children }) => {
   const backendPath = import.meta.env.VITE_BACKEND_URL;
-  const [softwareName, setSoftwareName] = useState('SavoryOps');
+  const softwareName = 'SavoryOps';
   const [logoUrl, setLogoUrl] = useState('/logo.png');
   const [generalSetting, setGeneralSetting] = useState(emptyGeneralSetting);
   const [socialMedia, setSocialMedia] = useState([]);
-  const [isLoading, setIsLoading] = useState(true);
-  const [primaryColor] = useState('#028802');
-  const [secondaryColor] = useState('#69e869');
+  const primaryColor = '#028802';
+  const secondaryColor = '#69e869';
 
   useEffect(() => {
+    if (!backendPath) return;
+
     const fetchLandingPageSettings = async () => {
       try {
         const response = await fetch(`${backendPath}/System/GetGeneralSetting_landingpage`, {
@@ -46,13 +47,7 @@ export const AppSettingsProvider = ({ children }) => {
       }
     };
 
-    if (!backendPath) {
-      setIsLoading(false);
-      return;
-    }
-
-    setIsLoading(true);
-    fetchLandingPageSettings().finally(() => setIsLoading(false));
+    fetchLandingPageSettings();
   }, [backendPath]);
 
   const value = useMemo(
@@ -61,13 +56,11 @@ export const AppSettingsProvider = ({ children }) => {
       logoUrl,
       generalSetting,
       socialMedia,
-      isLoading,
       primaryColor,
       secondaryColor,
       setLogoUrl,
-      setSoftwareName,
     }),
-    [logoUrl, softwareName, generalSetting, socialMedia, isLoading, primaryColor, secondaryColor],
+    [logoUrl, generalSetting, socialMedia],
   );
 
   return <AppSettingsContext.Provider value={value}>{children}</AppSettingsContext.Provider>;
