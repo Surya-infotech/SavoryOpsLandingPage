@@ -115,7 +115,24 @@ const ALIAS_MAP = {
   'operating-hours': 'branch-operating-hours',
   'after-hours': 'branch-operating-hours',
   'after-hours-ordering': 'branch-operating-hours',
-  'branch_operating_hours': 'branch-operating-hours'
+  'branch_operating_hours': 'branch-operating-hours',
+  hrms: 'hrms-management',
+  hr: 'hrms-management',
+  attendance: 'hrms-management',
+  payroll: 'hrms-management',
+  'hrms_management': 'hrms-management',
+  membership: 'membership-system',
+  memberships: 'membership-system',
+  'vip-membership': 'membership-system',
+  'membership_system': 'membership-system',
+  rewards: 'loyalty-rewards',
+  loyalty: 'loyalty-rewards',
+  'loyalty_rewards': 'loyalty-rewards',
+  'gift-cards': 'gift-cards-cashback',
+  giftcards: 'gift-cards-cashback',
+  cashback: 'gift-cards-cashback',
+  wallet: 'gift-cards-cashback',
+  'gift_cards_cashback': 'gift-cards-cashback'
 };
 
 const FEATURE_IMAGE_MAP = {
@@ -239,6 +256,14 @@ const FEATURE_IMAGE_MAP = {
   'waiter_call_assistance': '/images/features/waiter-mobile-pos.jpg',
   'branch-operating-hours': '/images/hero-platform.jpg',
   'branch_operating_hours': '/images/hero-platform.jpg',
+  'hrms-management': '/images/features/staff-management.jpg',
+  'hrms_management': '/images/features/staff-management.jpg',
+  'membership-system': '/images/order-types/dine-in.jpg',
+  'membership_system': '/images/order-types/dine-in.jpg',
+  'loyalty-rewards': '/images/order-types/quick-order.jpg',
+  'loyalty_rewards': '/images/order-types/quick-order.jpg',
+  'gift-cards-cashback': '/images/order-types/pickup.jpg',
+  'gift_cards_cashback': '/images/order-types/pickup.jpg',
 };
 
 const FeatureDetailPage = () => {

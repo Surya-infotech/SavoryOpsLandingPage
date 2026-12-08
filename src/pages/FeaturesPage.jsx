@@ -49,7 +49,11 @@ import {
   Tv as CustomerDisplayIcon,
   Devices as MultiStationPosIcon,
   RoomService as WaiterCallIcon,
-  AccessTime as OperatingHoursIcon
+  AccessTime as OperatingHoursIcon,
+  Badge as HrmsIcon,
+  CardMembership as MembershipIcon,
+  EmojiEvents as RewardsIcon,
+  CardGiftcard as GiftCardIcon
 } from '@mui/icons-material';
 import {
   Box,
@@ -214,9 +218,9 @@ const DETAILED_FEATURES = [
     category: 'mobile-apps',
     icon: <PhoneIcon sx={ICON_SIZE} />,
     title: '6-in-1 Employee Mobile App',
-    subtitle: 'Universal Role-Adaptive App (v4.0.4)',
+    subtitle: 'Universal Role-Adaptive App (v4.0.6)',
     description:
-      'One cross-platform app across 6 roles—Waiter, Cashier, Head Chef, Line Chef, Host, and Delivery—with QR Scanner, Cashier Checkout, Coupons, and Register Shift Z-Reports.'
+      '6 staff modes with QR Scanner, Pay-by-QR Links, Coupons, Rewards, Gift Card issuance, Guest Insights, Register Shift Z-Reports, and HRMS Time Clock & Payslips.'
   },
   {
     id: 'customer-mobile-app',
@@ -224,9 +228,9 @@ const DETAILED_FEATURES = [
     category: 'mobile-apps',
     icon: <MobileFriendlyIcon sx={ICON_SIZE} />,
     title: 'Customer Mobile App',
-    subtitle: 'Diner Ordering & Coupons (v4.0.4)',
+    subtitle: 'Ordering, Loyalty & Wallets (v4.0.6)',
     description:
-      'Commission-free Takeaway, Delivery & QR ordering with HomeMenuShowcase, floating cart bar, one-tap Coupon drawer, 5-stage tracker, and table reservations.'
+      'Commission-free ordering with HomeMenuShowcase, floating cart, Coupons, Membership Cards, Rewards, Gift Cards & Cashback Wallet, Floor-Plan Reservations & Gateway Checkout.'
   },
   {
     id: 'dedicated-restaurant-website',
@@ -236,7 +240,7 @@ const DETAILED_FEATURES = [
     title: 'Dedicated Restaurant Website',
     subtitle: 'White-Label Online Storefront',
     description:
-      'Every restaurant receives its own dedicated website with direct commission-free ordering, CouponBox promo modals, menu showcases, table reservations, and custom domains.'
+      'Dedicated restaurant storefront with direct commission-free ordering, Coupons, Membership Perks, Rewards, Gift Cards & Cashback, Reservation Deposits & Gateway Checkout.'
   },
   {
     id: 'qr-code-scanning',
@@ -351,6 +355,16 @@ const DETAILED_FEATURES = [
       'Configure localized staff rosters, granular role-based permissions, shift schedules, and individual server sales performance.'
   },
   {
+    id: 'hrms-management',
+    priority: 17.5,
+    category: 'multi-tenant-saas',
+    icon: <HrmsIcon sx={ICON_SIZE} />,
+    title: 'HRMS, Attendance & Payroll',
+    subtitle: 'Time Clock, Shifts & Payslips',
+    description:
+      'Shift templates, staff scheduling, mobile Time Clock attendance, leave & shift swaps, pay profiles, and automated payroll runs with PDF payslips.'
+  },
+  {
     id: 'multiple-business',
     priority: 18,
     category: 'multi-tenant-saas',
@@ -448,10 +462,10 @@ const DETAILED_FEATURES = [
     priority: 25,
     category: 'finance-reports',
     icon: <AssessmentIcon sx={ICON_SIZE} />,
-    title: '30+ Enterprise BI Reports',
-    subtitle: '5-Category Analytical Suite',
+    title: '40+ Enterprise BI Reports',
+    subtitle: 'Complete Analytical Suite',
     description:
-      'Comprehensive data suite: Sales, P&L, Order Cancellations, Driver Fleet Efficiency, Table Reservation Analytics, Food Cost Variance, Stock Ledger, and Table Turns.'
+      'Comprehensive data suite: Sales, P&L, Register Shifts, Gateway Transactions, Coupon Usage, Membership, Loyalty, Gift Card Liability, Cashback Wallet, and Table Turns.'
   },
   {
     id: 'business-analytics',
@@ -544,6 +558,36 @@ const DETAILED_FEATURES = [
     subtitle: 'Website, App, POS & Cashier Sync',
     description:
       'Business/branch-scoped percentage & flat coupons across all 4 ordering channels with per-customer limits, Available Coupons drawers, and Coupon Usage Reports.'
+  },
+  {
+    id: 'membership-system',
+    priority: 31.2,
+    category: 'mobile-apps',
+    icon: <MembershipIcon sx={ICON_SIZE} />,
+    title: 'Membership & VIP Perks',
+    subtitle: 'Plans, Allowances & Digital Cards',
+    description:
+      'Recurring restaurant membership plans with VIP badges, order-type perks, daily/weekly/monthly item allowances, PDF invoices, and Membership Reports.'
+  },
+  {
+    id: 'loyalty-rewards',
+    priority: 31.4,
+    category: 'mobile-apps',
+    icon: <RewardsIcon sx={ICON_SIZE} />,
+    title: 'Loyalty & Rewards Program',
+    subtitle: 'Points Earn & Catalog Redemption',
+    description:
+      'Configurable points-per-spend with branch overrides and reward catalogs (free items, flat or % discounts) redeemable at POS, Web & Apps.'
+  },
+  {
+    id: 'gift-cards-cashback',
+    priority: 31.6,
+    category: 'mobile-apps',
+    icon: <GiftCardIcon sx={ICON_SIZE} />,
+    title: 'Gift Cards & Cashback Wallet',
+    subtitle: 'Digital Cards & Happy-Hour Cashback',
+    description:
+      'PIN-protected digital/physical gift cards (issued online & at POS) plus Happy-Hour & First-Order cashback rules with wallet liability reports.'
   },
   {
     id: 'referral-system',

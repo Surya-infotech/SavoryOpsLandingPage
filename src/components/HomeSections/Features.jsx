@@ -36,6 +36,10 @@ import {
   RoomService as WaiterCallIcon,
   AccessTime as OperatingHoursIcon,
   ReceiptLong as RegisterShiftIcon,
+  Badge as HrmsIcon,
+  CardMembership as MembershipIcon,
+  EmojiEvents as RewardsIcon,
+  CardGiftcard as GiftCardIcon,
 } from '@mui/icons-material';
 import { Box, Button, Card, CardContent, Chip, Container, Typography } from '@mui/material';
 import { useMemo } from 'react';
@@ -173,7 +177,15 @@ const FEATURES = [
     icon: <PeopleIcon />,
     title: 'Staff Management',
     description:
-      'Add branch-wise employees, assign roles, schedule shifts, and manage workforce access.',
+      'Add branch-wise employees, assign granular permissions, schedule shifts, and manage workforce access.',
+  },
+  {
+    id: 'hrms-management',
+    priority: 11.5,
+    icon: <HrmsIcon />,
+    title: 'HRMS, Attendance & Payroll',
+    description:
+      'Shift templates, weekly rosters, mobile Time Clock check-in, leave & shift swaps, and automated payroll runs with payslips.',
   },
   {
     id: 'multiple-business',
@@ -211,9 +223,9 @@ const FEATURES = [
     id: 'advanced-reports',
     priority: 16,
     icon: <AssessmentIcon />,
-    title: '30+ Advanced Reports',
+    title: '40+ Advanced Reports',
     description:
-      'Complete Owner Panel suite across 5 categories: Sales, P&L, Order Cancellations, Driver Fleet Performance, Reservation Analytics, and Asset Valuation.',
+      'Complete Owner Panel suite: Sales, P&L, Register Shifts, Loyalty, Gift Card Liability, Cashback, Gateway Transactions & Asset Valuation.',
   },
   {
     id: 'tax-report',
@@ -259,6 +271,30 @@ const FEATURES = [
     icon: <CouponIcon />,
     title: 'Omnichannel Coupons',
     description: 'Create business/branch coupons across Website, App, POS & Cashier App with usage caps, eligibility drawers, and Coupon Usage Reports.',
+  },
+  {
+    id: 'membership-system',
+    priority: 21.2,
+    icon: <MembershipIcon />,
+    title: 'Membership & VIP Perks',
+    description:
+      'Launch recurring restaurant memberships with VIP badges, item allowances, digital membership cards, and PDF invoices.',
+  },
+  {
+    id: 'loyalty-rewards',
+    priority: 21.4,
+    icon: <RewardsIcon />,
+    title: 'Loyalty & Rewards',
+    description:
+      'Award points on orders with branch rate overrides and redeem free items or discounts across POS, Website, and Apps.',
+  },
+  {
+    id: 'gift-cards-cashback',
+    priority: 21.6,
+    icon: <GiftCardIcon />,
+    title: 'Gift Cards & Cashback Wallet',
+    description:
+      'Sell & reload PIN-protected digital/physical gift cards and run Happy-Hour & First-Order cashback rules into customer wallets.',
   },
   {
     id: 'referral-system',

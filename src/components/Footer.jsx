@@ -116,7 +116,9 @@ const Footer = () => {
     { name: 'Menu & Add-ons Control', icon: <MenuBookIcon />, href: '/features/menu-management' },
     { name: 'Table & QR Waiter Call', icon: <BranchIcon />, href: '/features/waiter-call-assistance' },
     { name: 'Multiple Business & Branches', icon: <BusinessIcon />, href: '/features/multiple-branches' },
-    { name: 'Staff & Role Management', icon: <PeopleIcon />, href: '/features/branch-staff-management' },
+    { name: 'Staff & HRMS (Shifts & Payroll)', icon: <PeopleIcon />, href: '/features/hrms-management' },
+    { name: 'Coupons, Loyalty & Gift Cards', icon: <AttachMoneyIcon />, href: '/features/gift-cards-cashback' },
+    { name: 'Membership & VIP Perks', icon: <StarIcon />, href: '/features/membership-system' },
     { name: '18 Languages (Arabic & Farsi RTL)', icon: <LanguageIcon />, href: '/features/multiple-languages' },
     { name: 'WhatsApp & Push Alerts', icon: <WhatsAppIcon />, href: '/features/whatsapp-notifications' }
   ];
@@ -124,12 +126,12 @@ const Footer = () => {
   const reportList = [
     { name: 'Register Shift & Z-Report Audit', icon: <ReceiptIcon />, href: '/features/pos-register-shifts' },
     { name: 'Profit & Loss (P&L) Report', icon: <AttachMoneyIcon />, href: '/features/advanced-reports' },
+    { name: 'Coupon, Loyalty & Cashback Reports', icon: <AssessmentIcon />, href: '/features/advanced-reports' },
+    { name: 'Gift Card Liability & Gateway Audits', icon: <ReceiptIcon />, href: '/features/advanced-reports' },
     { name: 'Table Turn 7-Day Heatmap', icon: <BarChartIcon />, href: '/features/advanced-reports' },
     { name: 'Food Cost Variance & Leakage', icon: <AssessmentIcon />, href: '/features/advanced-reports' },
     { name: 'Menu Engineering Matrix', icon: <BarChartIcon />, href: '/features/advanced-reports' },
     { name: 'Stock Balance & Movement', icon: <InventoryIcon />, href: '/features/advanced-reports' },
-    { name: 'Asset Valuation & Maintenance', icon: <ApartmentIcon />, href: '/features/advanced-reports' },
-    { name: 'Kitchen Speed & Prep Time', icon: <AssessmentIcon />, href: '/features/advanced-reports' },
     { name: 'Revenue & Tax Compliance', icon: <ReceiptIcon />, href: '/features/advanced-reports' }
   ];
 

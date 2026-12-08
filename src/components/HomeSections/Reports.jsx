@@ -34,6 +34,12 @@ import {
   Build as AssetMaintenanceIcon,
   SwapHoriz as AssetTransferIcon,
   PointOfSale as RegisterShiftIcon,
+  ConfirmationNumber as CouponReportIcon,
+  CreditCard as GatewayReportIcon,
+  CardMembership as MembershipReportIcon,
+  EmojiEvents as LoyaltyReportIcon,
+  CardGiftcard as GiftCardReportIcon,
+  Savings as CashbackReportIcon,
 } from '@mui/icons-material';
 import { Box, Card, CardContent, Chip, Container, Typography } from '@mui/material';
 
@@ -153,6 +159,54 @@ const REPORTS = [
     title: 'Order Cancellation & Void Report',
     description:
       'Audit cancelled orders and voided bills, track total lost revenue, monitor refund disbursements, and identify primary cancellation reasons.',
+  },
+  {
+    id: 'coupon-usage-report',
+    category: 'sales',
+    icon: <CouponReportIcon />,
+    title: 'Coupon Usage Report',
+    description:
+      'Track total coupon redemptions, total discount given, average discount, attributed order revenue, and unique promo codes redeemed.',
+  },
+  {
+    id: 'gateway-transactions-report',
+    category: 'sales',
+    icon: <GatewayReportIcon />,
+    title: 'Gateway Transactions Report',
+    description:
+      'Audit online Stripe, Razorpay, and PayPal transactions across orders, reservation deposits, gift card purchases, and refunds.',
+  },
+  {
+    id: 'membership-report',
+    category: 'sales',
+    icon: <MembershipReportIcon />,
+    title: 'Membership Revenue & Perks Report',
+    description:
+      'Monitor active VIP members, recurring plan signups, renewals, item allowance usage, and member order savings.',
+  },
+  {
+    id: 'loyalty-report',
+    category: 'dining',
+    icon: <LoyaltyReportIcon />,
+    title: 'Loyalty & Rewards Ledger Report',
+    description:
+      'Track points earned, catalog reward redemptions, active member balances, and branch-level reward ROI.',
+  },
+  {
+    id: 'giftcard-liability-report',
+    category: 'sales',
+    icon: <GiftCardReportIcon />,
+    title: 'Gift Card Liability Report',
+    description:
+      'Monitor issued digital and physical gift cards, reloads, redemptions, and outstanding unredeemed liability balances.',
+  },
+  {
+    id: 'cashback-wallet-report',
+    category: 'sales',
+    icon: <CashbackReportIcon />,
+    title: 'Cashback & Wallet Report',
+    description:
+      'Audit automated order cashback credits, manual wallet adjustments, wallet spend, and net customer wallet balances.',
   },
 
   // Group 2: Menu & Operations
@@ -337,13 +391,13 @@ const Reports = () => {
       <Container maxWidth="lg">
         <Box className="reports-header">
           <Box className="reports-badge">
-            <Chip icon={<ReportsSectionIcon />} label="30+ Executive Reports" className="reports-badge-chip" />
+            <Chip icon={<ReportsSectionIcon />} label="40+ Executive Reports" className="reports-badge-chip" />
           </Box>
           <Typography variant="h2" component="h2" className="reports-title">
             Enterprise Reporting &amp; Business Intelligence
           </Typography>
           <Typography variant="h5" className="reports-subtitle">
-            Transform dining room tickets, kitchen operations, inventory levels, and physical capital into actionable insights. Access 30+ real-time reports across Sales &amp; Financials, Menu Engineering, Dining Experience, Stock Movement, and Asset Management.
+            Transform dining room tickets, kitchen operations, inventory levels, marketing promotions, and physical capital into actionable insights. Access 40+ real-time reports across Sales &amp; Financials, Menu Engineering, Dining Experience, Stock Movement, and Asset Management.
           </Typography>
 
           {/* Category Filter Tabs */}

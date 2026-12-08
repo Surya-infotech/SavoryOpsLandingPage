@@ -441,9 +441,9 @@ export const FEATURES_DATA = {
   'advanced-reports': {
     id: 'advanced-reports',
     badge: 'Actionable Intelligence',
-    title: 'Advanced Restaurant Reports & Financial Analytics (30+ Reports)',
-    metaTitle: 'Restaurant Analytics & POS Reports Software (30+ Reports) | SavoryOps',
-    metaDescription: 'Make data-driven decisions with 30+ SavoryOps restaurant reports. Track daily sales, order cancellations, delivery driver performance, table reservations, AP aging, food cost variance, and stock alerts.',
+    title: 'Advanced Restaurant Reports & Financial Analytics (40+ Reports)',
+    metaTitle: 'Restaurant Analytics & POS Reports Software (40+ Reports) | SavoryOps',
+    metaDescription: 'Make data-driven decisions with 40+ SavoryOps restaurant reports. Track daily sales, coupon usage, loyalty, gift card liability, cashback wallets, gateway transactions, and food cost variance.',
     primaryKeyword: 'Restaurant POS Reports',
     secondaryKeywords: [
       'restaurant pos reports',
@@ -454,11 +454,11 @@ export const FEATURES_DATA = {
       'accounts payable aging report',
       'restaurant asset valuation report'
     ],
-    h1: 'Advanced Restaurant Reporting & Business Intelligence (30+ Reports)',
-    subtitle: 'Transform dining room transactions, kitchen operations, inventory consumption, and capital assets into actionable profit strategies across 5 comprehensive report categories.',
-    overview: 'Restaurant profitability hinges on mastering your prime costs: food, beverage, labor, and capital equipment. SavoryOps provides 30+ deep operational and financial reports organized into 5 strategic categories in the Owner Panel Report Hub. From real-time sales, order cancellations, and live Profit & Loss to Accounts Payable aging, delivery driver fleet efficiency, reservation analytics, theoretical food cost variance, low stock alerts, and capital asset valuation, SavoryOps gives you total back-of-house and front-of-house clarity.',
+    h1: 'Advanced Restaurant Reporting & Business Intelligence (40+ Reports)',
+    subtitle: 'Transform dining room transactions, kitchen operations, inventory consumption, marketing promotions, and capital assets into actionable profit strategies across 40+ reports.',
+    overview: 'Restaurant profitability hinges on mastering your prime costs: food, beverage, labor, promotions, and capital equipment. SavoryOps provides 40+ deep operational and financial reports in the Owner Panel Report Hub—covering Sales & Financial, Menu & Operations, Dining & Guests, Inventory & Stock, Marketing (Coupon Usage, Membership, Loyalty, Gift Card Liability, Cashback Wallet), Gateway Transactions, and Asset Management.',
     benefits: [
-      { title: '30+ Enterprise Operational Reports', desc: 'Centralized Report Hub organized into 5 strategic categories: Sales & Financial, Menu & Operations, Dining & Guests, Inventory & Stock, and Asset Management.' },
+      { title: '40+ Enterprise Operational Reports', desc: 'Centralized Report Hub covering Sales & Financial, Menu & Operations, Dining & Guests, Marketing & Loyalty, Inventory & Stock, and Asset Management.' },
       { title: 'Executive Profit & Loss & AP Aging', desc: 'Instant P&L calculations comparing gross dining sales with COGS and overhead, plus aging breakdowns of accounts payable (0-30, 31-60, 61-90, 90+ days).' },
       { title: 'Void & Order Cancellation Audits', desc: 'Eliminate internal leakage and cashier theft with itemized cancellation reasons, lost revenue calculations, and refund tracking.' },
       { title: 'Delivery Fleet & Driver Analytics', desc: 'Monitor driver transit times from kitchen pass to doorstep, track on-time delivery rates, and optimize courier turnaround.' },
@@ -469,16 +469,16 @@ export const FEATURES_DATA = {
       { title: 'Asset Valuation & Maintenance Audit', desc: 'Track physical equipment net book value, preventative maintenance repair expenses, and inter-branch equipment transfer logs.' }
     ],
     features: [
-      'Sales & Financial Reports: Gross & Net Revenue, Day Close & Register Shift Z-Reports (opening float, cash-in/cash-out, expected vs counted cash, discrepancy audits), Coupon Usage Report (total redemptions, total discount given, average discount, order revenue & unique coupons used), Branch-wise comparative sales, Date-wise trends, Tax compliance, Payment Mode tender split, Additional Charges breakdown, Profit & Loss (P&L), Expense & Income, Accounts Payable (AP) Aging Report, Supplier Spend Analysis, and Order Cancellation & Void Report.',
+      'Sales & Financial Reports: Gross & Net Revenue, Day Close & Register Shift Z-Reports (opening float, cash-in/cash-out, expected vs counted cash, discrepancy audits), Gateway Transactions Report, Coupon Usage Report, Membership Report, Gift Card Liability Report, Cashback Wallet Report, Branch-wise comparative sales, Date-wise trends, Tax compliance, Payment Mode tender split, Additional Charges breakdown, Profit & Loss (P&L), Expense & Income, Accounts Payable (AP) Aging Report, Supplier Spend Analysis, and Order Cancellation & Void Report.',
       'Menu & Operations Reports: Item-Wise sales velocity, Category contribution analysis, Menu Engineering Matrix (Stars, Plowhorses, Puzzles, Dogs), Food Cost Variance Analysis (Ideal vs Actual), Wastage & Loss tracking, Hourly Sales Rush heatmaps, and Kitchen Speed prep times.',
-      'Dining & Guests Reports: Dynamic Table Utilization & Turnover (7-Day × 16-Hour Peak Occupancy Heatmap, Lunch vs. Dinner dwell benchmarking, Party Size Seating Duration 1–2 / 3–4 / 5–6 / 7+ Pax), Customer Visit Frequency, Order Type distribution (Dine-In, Takeaway, Delivery, QR), Delivery Driver Performance Report, Table Reservation Analytics, Staff Sales & Tip Performance, and Guest Reviews & Feedback.',
+      'Dining & Guests Reports: Dynamic Table Utilization & Turnover (7-Day × 16-Hour Peak Occupancy Heatmap, Lunch vs. Dinner dwell benchmarking, Party Size Seating Duration 1–2 / 3–4 / 5–6 / 7+ Pax), Loyalty & Rewards Ledger Report, Customer Visit Frequency, Order Type distribution (Dine-In, Takeaway, Delivery, QR), Delivery Driver Performance Report, Table Reservation Analytics, Staff Sales & Tip Performance, and Guest Reviews & Feedback.',
       'Inventory & Stock Reports: Stock Balance valuation, Stock Ledger movement audit trails, Low Stock & Reorder Alert reports, ingredient consumption variance, and culinary shrinkage audits.',
       'Asset Management Reports: Asset Valuation & Depreciation report, Asset Maintenance & Service Logs report, and Inter-Branch Asset Transfer audit report.',
       'Custom Multi-Branch & Fiscal Year Filters: Filter by Branch, Fiscal Year, Day, Week, Month, Quarter, or custom date ranges with side-by-side comparative growth metrics.',
       'Multi-Format Exports: 1-click export of any report to Excel, CSV, or formatted presentation-ready PDF summaries.'
     ],
     faqs: [
-      { question: 'What reports are included in the SavoryOps Report Hub?', answer: 'The SavoryOps Report Hub provides 30+ specialized reports across 5 distinct categories: (1) Sales & Financial (Revenue, Day Close, Branch-wise, Date-wise, Tax-wise, Payment Mode, Additional Charges, Profit & Loss, Expense & Income, AP Aging, Supplier Spend, Order Cancellation & Voids); (2) Menu & Operations (Item-wise, Category-wise, Menu Engineering Matrix, Food Cost Variance, Wastage Loss, Hourly Rush, Kitchen Speed); (3) Dining & Guests (Table Utilization, Customer Frequency, Order Type, Driver Performance, Reservation Analytics, Staff Performance, Reviews); (4) Inventory & Stock (Stock Balance, Stock Ledger Movement, Low Stock & Reorder Alerts); and (5) Asset Management (Asset Valuation, Asset Maintenance, Asset Transfer).' },
+      { question: 'What reports are included in the SavoryOps Report Hub?', answer: 'The SavoryOps Report Hub provides 40+ specialized reports across Sales & Financial (Revenue, Day Close, Register Shift Z-Reports, Branch-wise, Date-wise, Tax-wise, Payment Mode, Gateway Transactions, Additional Charges, Coupon Usage, Membership, Gift Card Liability, Cashback Wallet, Profit & Loss, Expense & Income, AP Aging, Supplier Spend, Order Cancellation & Voids); Menu & Operations (Item-wise, Category-wise, Menu Engineering Matrix, Food Cost Variance, Wastage Loss, Hourly Rush, Kitchen Speed); Dining & Guests (Table Utilization, Loyalty & Rewards Ledger, Customer Frequency, Order Type, Driver Performance, Reservation Analytics, Staff Performance, Reviews); Inventory & Stock (Stock Balance, Stock Ledger Movement, Low Stock & Reorder Alerts); and Asset Management (Asset Valuation, Asset Maintenance, Asset Transfer).' },
       { question: 'How does the Order Cancellation & Void Report prevent front-of-house revenue leakage?', answer: 'The Order Cancellation Report captures every cancelled order, voided bill, and customer refund alongside timestamped cashier authorization notes and specific reason codes (e.g. kitchen delay, item 86-ed, customer mind change), identifying suspicious patterns before they drain your revenue.' },
       { question: 'What insights does the Delivery Driver Performance Report deliver?', answer: 'It benchmarks delivery fleet efficiency by tracking dispatch-to-door transit minutes, active couriers, completed deliveries, and on-time percentages per driver so you can optimize delivery radiuses and courier scheduling.' },
       { question: 'How does Table Reservation Analytics help optimize dining room turnover?', answer: 'Reservation Analytics tracks booking fulfillment rates, no-show trends, cancellation percentages, average party sizes, and peak shift distribution across dining areas, helping operators set intelligent overbooking thresholds and eliminate empty tables.' },
@@ -488,7 +488,7 @@ export const FEATURES_DATA = {
       { question: 'Can I export reports for my accountant or tax auditor?', answer: 'Yes. All SavoryOps financial, sales, tax, inventory, and asset reports export cleanly to Excel, CSV, and formatted PDF summaries with one click.' },
       { question: 'Can I compare sales and inventory performance between multiple restaurant branches?', answer: 'Yes. The Branch-Wise and consolidated reports give multi-location operators side-by-side comparisons of gross revenue, average check sizes, order counts, stock valuation, and equipment assets across all outlets.' }
     ],
-    ctaText: 'Explore All 30+ Reports',
+    ctaText: 'Explore All 40+ Reports',
     ctaLink: '/features'
   },
   'order-cancellation-report': {
@@ -1068,11 +1068,11 @@ export const FEATURES_DATA = {
       { title: 'Automated Guest SMS Confirmations', desc: 'Send automated booking reminders and confirmation texts to reduce costly no-shows.' }
     ],
     features: [
-      'Interactive visual floor map designer matching your physical dining rooms, patio, and bar sections',
-      'Direct online table reservation widget embeddable on your website, Google Business Profile, and Instagram',
+      'Interactive visual floor map & Floor Plan Picker allowing guests and hosts to select dining zones and tables during booking',
+      'Configurable Table Reservation Deposits collected securely online via Stripe, Razorpay, or PayPal to eliminate no-shows',
+      'Direct online table reservation flow across your Customer Website, Customer App, and Employee Host Mode',
       'Real-time table status tracking: Reserved, Seated, Order Placed, Billed, and Cleaning',
-      'Digital guest waitlist with automated SMS alerts when tables are ready',
-      'Guest dining preference history, VIP tags, dietary restrictions, and anniversary notes',
+      'Guest dining preference history, VIP tags, dietary restrictions, and celebration notes',
       'Automated party size pacing to prevent overwhelming kitchen line cooks at the top of the hour'
     ],
     faqs: [
@@ -1455,11 +1455,11 @@ export const FEATURES_DATA = {
     ],
     features: [
       'Role-Adaptive UI Morphing: Dynamic interface rendering based on JWT authenticated staff role permissions.',
-      'Waiter Mode: Visual floor plan table selector, digital catalog ordering, addon notes, Waiter Call alert banners, and dish ready alerts.',
-      'Cashier Mode: Portable billing terminal with QR Scanner, Cashier Checkout & Coupon application, station Register Shift bar (Cash In/Out, Drawer Summary & Z-Reports), and thermal printer sync.',
-      'Head Chef Mode: Kitchen queue supervisor dashboard with preparation timing alerts and station bottleneck tracking.',
-      'Line Chef Mode: High-contrast order ticket cards with 1-tap item bumping to "Ready" status.',
-      'Host / Greeter Mode: Front-of-house waiting list management, reservation confirmation, and table allocation.',
+      'Waiter Mode & Guest Insights: Visual floor plan table selector, digital catalog ordering, Waiter Call alert banners, and Customer 360° Guest Insights.',
+      'Cashier Mode: Portable billing terminal with QR Scanner, Pay-by-QR Payment Links, Coupons, Loyalty Redemption, Gift Card Issuance/Reload, station Register Shift bar (Cash In/Out, Drawer Summary & Z-Reports), and thermal printer sync.',
+      'Built-In Employee HRMS: Mobile Time Clock check-in/out, My Schedule & Shift Swaps, and downloadable My Payslips.',
+      'Head Chef & Line Chef Modes: Kitchen queue management with preparation timing alerts, station bottleneck tracking, and 1-tap item bumping to "Ready" status.',
+      'Host / Greeter Mode: Create and manage table reservations with visual Floor Plan Picker, reservation deposit tracking, and seating allocation.',
       'Delivery Driver Mode: Assigned dispatch queue, turn-by-turn GPS navigation, in-app customer calling, and doorstep payment confirmation.'
     ],
     faqs: [
@@ -1500,11 +1500,11 @@ export const FEATURES_DATA = {
     features: [
       'Multi-Channel Ordering: Unified support for Dine-In QR ordering (via built-in QR Scanner), Curbside Takeaway, and Scheduled Home Delivery.',
       'HomeMenuShowcase & Showcase Details: Curated homepage carousels for featured menus, categories, dishes, combos, and deals.',
-      'Dedicated CartScreen & Floating Cart Bar: Centralized cart billing & tax breakdown calculator with one-tap Coupon application and promo eligibility checks.',
+      'Dedicated CartScreen & Checkout: Floating cart bar, centralized tax breakdown, Coupons, Membership Perks, Loyalty Redemptions, Gift Cards, Cashback Wallet, and online Gateway Checkout.',
+      'Digital Membership Cards & Rewards Wallet: View active VIP memberships, PDF membership invoices, reward points balances, and gift card wallet balances.',
       'Live Step-by-Step Order Tracker: Real-time visual progress timeline keeping diners informed at every preparation stage, plus digital invoice export.',
-      'Digital Table Reservation Engine: Diners book tables with instant status notifications upon host confirmation.',
-      'Multiple Saved Delivery Addresses: Store Home, Work, and Custom address pins with landmark notes.',
-      'Direct Ratings & Dish Reviews: Diners rate individual menu dishes with comments and photos.'
+      'Digital Table Reservation Engine: Diners pick tables via Floor Plan Picker, pay optional reservation deposits, and receive instant confirmation.',
+      'Multiple Saved Delivery Addresses & Dish Reviews: Store Home/Work pins and rate individual menu dishes with comments and photos.'
     ],
     faqs: [
       { question: 'Can customers order food while sitting at their table without downloading the app?', answer: 'Yes. Scanning the table QR opens the responsive web version instantly without requiring an app download, while regular diners can use the native mobile app for saved preferences.' },
@@ -1842,10 +1842,10 @@ export const FEATURES_DATA = {
       'Visual Interactive Menu Showcase: Rich photo menus categorized by courses, complete with dietary badges (Vegan, Halal, Gluten-Free) and spice levels.',
       'Multi-Step Modifier & Add-on Customizer: Guests customize dishes with sauces, toppings, portion sizes, preparation temperatures, and cooking notes.',
       'Homepage Showcases & Deals Filtering: Curate highlighted carousels for Chef Specials, Category Spotlights, Combo Meal Bundles, and Unlimited Buffets with timezone-aware deal filtering.',
-      'CouponBox & Available Coupons Modal: Diners enter promo codes or browse eligible offers with best-savings highlights and centralized cart billing/tax breakdowns.',
-      'Online Table Booking Engine: Self-service table booking with instant confirmation, status history, guest celebration requests, and cancellation management.',
-      'Live 5-Stage Order Progress Tracker: Customers watch real-time order status updates: Placed → In Prep → Cooking → Out for Delivery → Delivered.',
-      'Digital Tax Invoice Generation: 1-click download of beautifully styled, branded HTML/PDF tax invoices for guests and corporate expense records.',
+      'Coupons, Loyalty, Memberships, Gift Cards & Cashback: Diners apply Coupons, redeem Loyalty points, use Membership VIP perks, purchase/redeem Gift Cards, and spend Cashback Wallet balances at checkout.',
+      'Online Table Booking with Floor Plan Picker & Deposits: Self-service table booking with visual seat selection, configurable reservation deposits, and instant confirmation.',
+      'Online Gateway Checkout & Live 5-Stage Tracker: Pay via Stripe, Razorpay, or PayPal and track orders in real time from Placed → Delivered.',
+      'Digital Tax Invoice Generation: 1-click download of beautifully styled, branded HTML/PDF tax invoices for orders and memberships.',
       'Promotional Banners & Newsletter Subscribers: Manage hero banners, announcement bars, and direct email subscriber campaigns from the Owner Panel.',
       'Verified Reviews & Star Ratings: Collect verified guest reviews, ratings, and feedback directly on menu items to build diner social proof.'
     ],
@@ -2033,15 +2033,15 @@ export const FEATURES_DATA = {
     ],
     features: [
       'Triple Gateway Support: Pre-integrated with Stripe, Razorpay, and PayPal with modular gateway activation controls.',
-      'Unified Checkout Experience: Accept Visa, Mastercard, Apple Pay, Google Pay, UPI, and PayPal across storefront and mobile ordering.',
+      'Customer Online Checkout & Reservation Deposits: Accept online payments for delivery/takeaway/QR orders, Gift Card purchases & reloads, and Table Reservation deposits.',
+      'Pay-by-QR Payment Links in Employee App: Cashiers generate instant Pay-by-QR links at the table or counter for seamless contactless diner settlement.',
       'Owner Self-Purchase Portal: Restaurant owners browse subscription tiers, select monthly or yearly billing, and complete checkout in seconds.',
-      'Modular Addon Purchases: Purchase additional branch licenses, SMS packs, and premium modules without contacting sales.',
+      'Modular Addon Purchases: Purchase additional branch licenses and premium modules without contacting sales.',
       'Dynamic Currency Support: Automatically formats currency symbols, decimal separators, and thousands separators based on venue configuration.',
       'Automated Invoice & Billing History: Generates downloadable PDF invoices with tax breakdown and transaction reference numbers upon payment.',
-      'Split-Tender POS Billing: Cashiers can split a single restaurant bill across Cash, Credit Card, and UPI digital payments.',
-      'Promotional Coupon Code Validation: Real-time discount code calculation for percentage-off or flat-rate promotional campaigns.',
-      'Secure Webhook Reconciliation: Automated background webhook processing ensures subscriptions activate immediately upon payment confirmation.',
-      'Refund & Payment Audit Trails: Detailed payment tracking with transaction IDs, payment methods, and timestamps for seamless financial audits.'
+      'Split-Tender POS Billing: Cashiers can settle bills across Cash, Credit Card, UPI, Gift Cards, and Cashback Wallet balances.',
+      'Promotional Coupon & Loyalty Validation: Real-time discount calculation alongside Gateway Transactions Reports for full payment reconciliation.',
+      'Secure Webhook Reconciliation: Automated background webhook processing confirms payments, reservations, and subscriptions immediately.'
     ],
     faqs: [
       { question: 'Which payment gateways are supported in SavoryOps?', answer: 'SavoryOps natively supports Stripe, Razorpay, and PayPal, covering international credit/debit cards, digital wallets, and UPI payments.' },
@@ -2248,5 +2248,158 @@ export const FEATURES_DATA = {
     ],
     ctaText: 'Explore Multi-Branch Controls',
     ctaLink: '/features/multiple-branches'
+  },
+  'hrms-management': {
+    id: 'hrms-management',
+    badge: 'Workforce, Attendance & Payroll',
+    title: 'Restaurant HRMS, Shift Scheduling, Time Clock & Payroll Software',
+    metaTitle: 'Restaurant HRMS, Staff Attendance & Payroll Software | SavoryOps',
+    metaDescription: 'Streamline restaurant HR with shift templates, weekly schedules, mobile Time Clock attendance, leave & shift swaps, pay profiles, and automated payroll runs with payslips.',
+    primaryKeyword: 'Restaurant HRMS and Payroll Software',
+    secondaryKeywords: [
+      'restaurant hrms software',
+      'restaurant staff attendance time clock',
+      'restaurant shift scheduling',
+      'restaurant payroll and payslips',
+      'employee shift swap management'
+    ],
+    h1: 'Complete Restaurant HRMS: Shifts, Time Clock Attendance & Payroll',
+    subtitle: 'Create reusable shift templates, publish branch schedules, track mobile clock-ins, approve leave & shift swaps, and run payroll with downloadable employee payslips.',
+    overview: 'Managing restaurant labor across front-of-house, kitchen, and delivery teams requires more than basic user accounts. SavoryOps includes a complete built-in HRMS module spanning the Owner Web portal and the Employee Mobile App: build reusable Shift Templates, assign weekly Shift Schedules, track staff Attendance & Timesheets via the mobile Time Clock, handle Leave Requests and Shift Swaps, configure Employee Pay Profiles, and execute Payroll Runs with digital Payslips.',
+    benefits: [
+      { title: 'Reusable Shift Templates & Rosters', desc: 'Design morning, afternoon, and closing shift templates once and assign branch schedules in minutes.' },
+      { title: 'Mobile Time Clock & Timesheets', desc: 'Staff clock in and out directly from the Employee Mobile App with live branch attendance tracking in Owner Web.' },
+      { title: 'Leave & Shift Swap Workflows', desc: 'Employees submit leave requests or shift swaps while managers approve changes without roster gaps.' },
+      { title: 'Automated Payroll & Digital Payslips', desc: 'Calculate pay runs from attendance timesheets and pay profiles, and deliver itemized payslips directly to the Employee App.' }
+    ],
+    features: [
+      'Shift Templates & Weekly Shift Scheduler across all restaurant branches',
+      'Mobile Time Clock attendance tracking with Owner Web Attendance Timesheets',
+      'Employee Leave Request & Shift Swap management with approval workflows',
+      'Configurable Employee Pay Profiles supporting hourly and salaried structures',
+      'Automated Payroll Runs with itemized Employee Payslip generation (viewable in Employee App My Payslips)',
+      'Granular Employee Role Permissions integrated with POS, KDS, and branch operations'
+    ],
+    faqs: [
+      { question: 'Can staff clock in and check their shifts from their phones?', answer: 'Yes. The Employee Mobile App includes dedicated Time Clock, My Schedule, and My Payslips screens synced directly with your Owner Web HRMS module.' },
+      { question: 'Does SavoryOps handle shift templates and swaps?', answer: 'Yes. Managers can define reusable Shift Templates, publish schedules, and review employee leave or shift swap requests from one dashboard.' },
+      { question: 'How does payroll work in SavoryOps HRMS?', answer: 'You configure each employee’s Pay Profile, review verified attendance timesheets, and generate Payroll Runs that automatically publish downloadable payslips to each employee.' }
+    ],
+    ctaText: 'Start Free 14-Day Trial',
+    ctaLink: '/signup'
+  },
+  'membership-system': {
+    id: 'membership-system',
+    badge: 'Recurring VIP Dining',
+    title: 'Restaurant Membership Plans, VIP Perks & Digital Cards',
+    metaTitle: 'Restaurant Customer Membership & VIP Perks Software | SavoryOps',
+    metaDescription: 'Create recurring restaurant membership plans with VIP badges, order-type perks, item allowances, digital membership cards, PDF invoices, and Membership Reports.',
+    primaryKeyword: 'Restaurant Membership Software',
+    secondaryKeywords: [
+      'restaurant membership program',
+      'vip dining membership software',
+      'restaurant subscription perks',
+      'digital membership card restaurant',
+      'recurring restaurant membership'
+    ],
+    h1: 'Restaurant Membership Plans, VIP Perks & Digital Member Cards',
+    subtitle: 'Turn regular diners into recurring VIP subscribers with custom membership tiers, item allowances, order-type discounts, digital cards, and automated PDF invoices.',
+    overview: 'Build predictable recurring revenue and lock in loyal guests with SavoryOps Memberships. Operators launch business- or branch-level membership plans with custom VIP badges, order-type eligibility, recurring billing, and daily/weekly/monthly/per-visit item allowances. Diners sign up online or in the Customer App, view their Digital Membership Card, enjoy automatic Membership Perk banners in their cart, download PDF membership invoices, and owners track performance in Membership Reports.',
+    benefits: [
+      { title: 'Predictable Recurring Revenue', desc: 'Sell monthly or custom-duration VIP memberships with automated perk tracking across your website and mobile app.' },
+      { title: 'Configurable Item Allowances', desc: 'Grant members complimentary or discounted items capped by daily, weekly, monthly, or per-visit periods.' },
+      { title: 'Automatic Cart Perk Detection', desc: 'Carts automatically show active Membership Perk banners and upsells across Customer Website and Customer App.' },
+      { title: 'Digital Cards & PDF Invoices', desc: 'Members access digital membership cards and downloadable PDF membership invoices anytime.' }
+    ],
+    features: [
+      'Business-level or branch-scoped Membership Plans with custom taglines, colors, icons, and VIP badges',
+      'Item Allowance rules (max quantity per daily, weekly, monthly, or per-visit cycle) plus order-type restrictions',
+      'In-cart MembershipPerkBanner highlighting active member savings and upgrade prompts',
+      'Dedicated Digital Membership Card, My Memberships history, and automated Membership PDF Invoices',
+      'Owner Web Membership management and dedicated Membership Report tracking active members and perks usage'
+    ],
+    faqs: [
+      { question: 'What benefits can we include in a restaurant membership plan?', answer: 'Plans support VIP badges, order-type restrictions (Dine-In, Delivery, Pickup, Takeaway), member discounts, and itemized allowances capped daily, weekly, monthly, or per visit.' },
+      { question: 'Where do customers view and use their membership?', answer: 'Customers can purchase memberships, view their Digital Membership Card, download PDF invoices, and automatically apply member perks in their cart on both the Customer Website and Customer Mobile App.' },
+      { question: 'Can I limit a membership plan to specific branches?', answer: 'Yes. Each membership plan can apply across your entire business or be scoped to selected branches.' }
+    ],
+    ctaText: 'Start Free 14-Day Trial',
+    ctaLink: '/signup'
+  },
+  'loyalty-rewards': {
+    id: 'loyalty-rewards',
+    badge: 'Points & Repeat Visits',
+    title: 'Restaurant Loyalty Points & Reward Catalog Software',
+    metaTitle: 'Restaurant Loyalty Program & Points Rewards Software | SavoryOps',
+    metaDescription: 'Reward diners with points per purchase, branch-level rate overrides, and a catalog of free items or discounts redeemable across POS, Website, Customer App, and Employee App.',
+    primaryKeyword: 'Restaurant Loyalty Rewards Software',
+    secondaryKeywords: [
+      'restaurant loyalty program software',
+      'restaurant points rewards system',
+      'pos loyalty redemption',
+      'customer reward catalog restaurant'
+    ],
+    h1: 'Omnichannel Restaurant Loyalty Points & Reward Catalog',
+    subtitle: 'Automatically award points on every order and let guests redeem free dishes, flat discounts, or percentage rewards seamlessly across Web, App, and POS.',
+    overview: 'Increase visit frequency and average ticket value with a built-in Loyalty & Rewards engine integrated directly into every SavoryOps checkout flow. Configure earn rules (points per currency unit with optional branch-level rate overrides and minimum order thresholds) alongside a Reward Catalog offering Free Items, Fixed Discounts, or Percentage Discounts—all redeemable at Owner POS, Employee Cashier App, Customer Website, and Customer Mobile App with full Loyalty Report tracking.',
+    benefits: [
+      { title: 'Flexible Earn & Branch Overrides', desc: 'Define business-wide earn rates and minimum order thresholds, or customize earn/redeem rates per branch.' },
+      { title: 'Multi-Type Reward Catalog', desc: 'Offer Free Menu Items, Fixed Amount Discounts, or Percentage Discounts (with max discount caps) in exchange for points.' },
+      { title: 'Redeem Anywhere (POS, Web & App)', desc: 'Cashiers apply points via the POS Loyalty Modal or Employee App, and diners redeem directly during online checkout.' },
+      { title: 'Full Points Ledger & Loyalty Report', desc: 'Audit every point earned, redeemed, or adjusted alongside ROI metrics in the Owner Web Loyalty Report.' }
+    ],
+    features: [
+      'Configurable Points-per-Currency earn rates, minimum spend thresholds, and per-branch overrides',
+      'Reward Catalog supporting Free Item rewards, Fixed Discounts, and Percentage Discounts with max caps',
+      'Omnichannel redemption across Owner POS (PosLoyaltyModal), Employee Cashier App, Customer Website, and Customer Mobile App',
+      'Customer Reward Wallet & History views showing earned points, redemptions, and available rewards',
+      'Owner Web Loyalty & Rewards Report tracking active point balances, catalog redemptions, and ledger history'
+    ],
+    faqs: [
+      { question: 'What types of rewards can diners redeem with their points?', answer: 'You can create Reward Catalog items for complimentary menu items (free items), fixed currency discounts, or percentage discounts with optional maximum caps.' },
+      { question: 'Can staff redeem customer loyalty points at the counter POS?', answer: 'Yes. Cashiers can look up a customer’s reward balance and apply eligible rewards directly inside Owner POS and the Employee Mobile App.' },
+      { question: 'Can different branches have different point earn rates?', answer: 'Yes. Each branch can override the business default earn and redeem rates or enable/disable rewards independently.' }
+    ],
+    ctaText: 'Start Free 14-Day Trial',
+    ctaLink: '/signup'
+  },
+  'gift-cards-cashback': {
+    id: 'gift-cards-cashback',
+    badge: 'Prepaid Revenue & Wallets',
+    title: 'Restaurant Gift Cards & Cashback Wallet Software',
+    metaTitle: 'Restaurant Gift Cards & Cashback Wallet Software | SavoryOps',
+    metaDescription: 'Sell and reload PIN-protected digital and physical gift cards, launch Happy-Hour and First-Order cashback rules, and track liabilities with Gift Card & Cashback Wallet Reports.',
+    primaryKeyword: 'Restaurant Gift Card and Cashback Software',
+    secondaryKeywords: [
+      'restaurant digital gift cards',
+      'restaurant cashback wallet',
+      'pos gift card issuance and reload',
+      'happy hour cashback restaurant',
+      'gift card liability report'
+    ],
+    h1: 'Branded Digital & Physical Gift Cards + Automated Cashback Wallets',
+    subtitle: 'Drive upfront prepaid revenue with PIN-protected gift cards and bring guests back with automated Happy-Hour, First-Order, and channel-targeted cashback rules.',
+    overview: 'Unlock upfront cash flow and repeat dining visits with SavoryOps Gift Cards and Cashback Wallets. Issue or reload digital and physical gift cards online or right at the POS counter—complete with encrypted card codes, QR tokens, PIN protection, and gift-for-someone-else delivery. Pair gift cards with automated Cashback Rules supporting Happy Hours, First-Order-Only bonuses, channel/order-type targeting, and real-time Gift Card Liability and Cashback Wallet Reports.',
+    benefits: [
+      { title: 'Digital & Physical Gift Cards', desc: 'Sell online or issue/reload in-store from Owner POS and the Employee App with QR tokens and PIN-lock security.' },
+      { title: 'Gift-to-a-Friend Experience', desc: 'Diners can purchase gift cards for themselves or send them directly to recipients for birthdays and celebrations.' },
+      { title: 'Happy-Hour & First-Order Cashback', desc: 'Schedule cashback rules by day of week and time window, target first-time guests, and cap max cashback per order.' },
+      { title: 'Liability & Wallet Audit Reports', desc: 'Track issued balances, reloads, redemptions, manual wallet adjustments, and unredeemed liabilities cleanly.' }
+    ],
+    features: [
+      'Digital and physical Gift Cards with encrypted card codes, QR tokens, PIN verification, and brute-force lockout protection',
+      'Issue, reload, and redeem Gift Cards across Customer Website, Customer App, Owner POS, and Employee App (PosIssueGiftCardModal)',
+      'Cashback Rules with Percentage or Fixed rewards, Happy Hours (day-of-week + HH:mm time windows), First-Order-Only & per-customer caps',
+      'Channel & Order-Type targeting for cashback across Website, User App, POS, and Employee App',
+      'Customer Wallet Account & Manual Wallet Adjustment controls in Owner Web with full transaction ledgers',
+      'Dedicated Gift Card Liability Report and Cashback Wallet Report in the Owner Panel Report Hub'
+    ],
+    faqs: [
+      { question: 'Can gift cards be issued and reloaded right at the POS counter?', answer: 'Yes. Staff can issue new digital/physical gift cards and reload existing balances directly from Owner Web POS and the Employee Cashier App.' },
+      { question: 'How are gift cards secured against unauthorized use?', answer: 'Every gift card uses a hashed card code, QR token, and configurable PIN verification with automatic temporary lockout after repeated failed PIN attempts.' },
+      { question: 'How do Cashback Wallet rules work?', answer: 'You can award percentage or fixed cashback into a guest’s wallet based on eligible order spend, restrict rules to Happy Hours or First Orders only, and let guests spend wallet balances on future orders.' }
+    ],
+    ctaText: 'Start Free 14-Day Trial',
+    ctaLink: '/signup'
   }
 };

@@ -1,10 +1,12 @@
 import {
   CalendarToday as CalendarTodayIcon,
   CardGiftcard as CardGiftcardIcon,
+  CardMembership as MembershipIcon,
   CheckCircle as CheckCircleIcon,
   ConfirmationNumber as CouponIcon,
   CreditCard as PaymentGatewayIcon,
   DevicesOther as DevicesOtherIcon,
+  EmojiEvents as RewardsIcon,
   Groups as GroupsIcon,
   Inventory2 as Inventory2Icon,
   Language as LanguageIcon,
@@ -16,7 +18,6 @@ import {
   Sms as SmsIcon,
   Storefront as StorefrontIcon,
   TableBar as TableBarIcon,
-  VpnKey as VpnKeyIcon,
   WhatsApp as WhatsAppIcon,
   Tv as CustomerDisplayIcon,
   PointOfSale as RegisterShiftIcon,
@@ -169,17 +170,42 @@ const RECENTLY_SHIPPED_FEATURES = [
     link: '/features/dedicated-restaurant-website',
     icon: <MenuBookIcon sx={{ fontSize: 24 }} />,
     color: '#0ea5e9'
+  },
+  {
+    title: 'HRMS, Shifts & Payroll',
+    subtitle: 'Attendance, Schedules & Payslips',
+    description: 'Manage shift templates, staff rosters, mobile Time Clock attendance, leave & shift swaps, pay profiles, and automated payroll runs with employee payslips.',
+    link: '/features/hrms-management',
+    icon: <GroupsIcon sx={{ fontSize: 24 }} />,
+    color: '#028802'
+  },
+  {
+    title: 'Membership & VIP Perks',
+    subtitle: 'Plans, Allowances & Digital Cards',
+    description: 'Launch recurring restaurant memberships with VIP badges, order-type perks, daily/weekly/monthly item allowances, PDF membership invoices, and Membership Reports.',
+    link: '/features/membership-system',
+    icon: <MembershipIcon sx={{ fontSize: 24 }} />,
+    color: '#0d9488'
+  },
+  {
+    title: 'Loyalty & Rewards Program',
+    subtitle: 'Points Earn, Catalog & POS Sync',
+    description: 'Award points per spend with branch rate overrides and let guests redeem free items or discounts across POS, Employee App, Customer App, and Website.',
+    link: '/features/loyalty-rewards',
+    icon: <RewardsIcon sx={{ fontSize: 24 }} />,
+    color: '#f97316'
+  },
+  {
+    title: 'Gift Cards & Cashback Wallet',
+    subtitle: 'Digital/Physical Cards & Happy Hours',
+    description: 'Issue & reload PIN-protected gift cards (online & POS), run Happy-Hour and First-Order cashback rules, and track liabilities & wallet balances in real time.',
+    link: '/features/gift-cards-cashback',
+    icon: <CardGiftcardIcon sx={{ fontSize: 24 }} />,
+    color: '#8b5cf6'
   }
 ];
 
 const UPCOMING_ROADMAP = [
-  {
-    title: 'HRM System',
-    subtitle: 'Human Resource Management',
-    description: 'Complete Human Resource Management with employee attendance, biometric timeclocks, shift rostering, and payroll tracking.',
-    icon: <GroupsIcon sx={{ fontSize: 24 }} />,
-    color: 'color-mix(in srgb, var(--primary-color) 80%, var(--secondary-color))'
-  },
   {
     title: 'AI Predictive Inventory',
     subtitle: 'Smart Demand Prediction',
@@ -202,25 +228,11 @@ const UPCOMING_ROADMAP = [
     color: 'var(--secondary-color)'
   },
   {
-    title: 'Membership & VIP Tiers',
-    subtitle: 'Customer Membership',
-    description: 'Manage recurring customer memberships with tiered dining benefits, VIP discounts, and automated renewal billing.',
-    icon: <VpnKeyIcon sx={{ fontSize: 24 }} />,
-    color: 'var(--primary-color)'
-  },
-  {
     title: 'Catering & Event Booking',
     subtitle: 'Banquet & Event Management',
     description: 'Manage large catering orders and event banquet bookings with detailed multi-course planning, scheduling, and deposit coordination.',
     icon: <CalendarTodayIcon sx={{ fontSize: 24 }} />,
     color: 'var(--primary-color)'
-  },
-  {
-    title: 'Gift Card Vouchers',
-    subtitle: 'Digital & Physical Gift Cards',
-    description: 'Create, sell, and redeem branded digital and printable gift cards with balance tracking and automated expiry management.',
-    icon: <CardGiftcardIcon sx={{ fontSize: 24 }} />,
-    color: 'var(--secondary-color)'
   }
 ];
 

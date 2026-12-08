@@ -170,7 +170,7 @@ const Navigation = () => {
     {
       id: 'inventory-ops',
       category: 'Inventory & Operations',
-      tagline: 'Smart BOM, assets & 30+ reports',
+      tagline: 'Smart BOM, HRMS, assets & 40+ reports',
       icon: <InventoryIcon fontSize="small" />,
       promo: {
         title: 'Real-Time Food Cost Control',
@@ -188,10 +188,18 @@ const Navigation = () => {
           badgeColor: '#0d9488'
         },
         {
-          text: '30+ Advanced Reports',
-          description: 'In-depth sales analytics, tax audits & staff KPI metrics',
+          text: '40+ Advanced Reports',
+          description: 'Sales, P&L, loyalty, gift cards, tax audits & staff KPIs',
           path: '/features/advanced-reports',
           icon: <ReportsIcon fontSize="small" />
+        },
+        {
+          text: 'HRMS, Shifts & Payroll',
+          description: 'Time clock attendance, shift templates, leave & payslips',
+          path: '/features/hrms-management',
+          icon: <AssetIcon fontSize="small" />,
+          badge: 'New',
+          badgeColor: '#028802'
         },
         {
           text: 'Finance & Expense Control',

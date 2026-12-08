@@ -163,15 +163,15 @@ const WhySavoryOps = () => {
     },
     {
       icon: <ReportsIcon sx={{ fontSize: 32 }} />,
-      title: '30+ Deep-Dive Executive & Back-of-House Reports',
+      title: '40+ Deep-Dive Executive & Back-of-House Reports',
       image: '/images/features/reports-analytics.jpg',
       description:
-        'Make data-backed decisions with over 30 interactive reports across Sales & Financials, Order Cancellations, Delivery Fleet Performance, Reservation Analytics, Menu Engineering, Kitchen Speed, Stock Movement, and Asset Valuation.',
+        'Make data-backed decisions with over 40 interactive reports across Sales & Financials, Coupon Usage, Gateway Transactions, Memberships, Loyalty, Gift Card Liability, Cashback Wallets, Order Cancellations, Delivery Fleet, Reservations, Menu Engineering, Stock Movement, and Asset Valuation.',
       highlights: [
+        'Coupon Usage, Membership, Loyalty, Gift Card Liability, Cashback & Gateway Reports',
         'Order Cancellation Audits, Driver Fleet Performance, and Reservation Analytics',
         'Menu Engineering Matrix & Food Cost Variance for plate margin optimization',
-        'Live Stock Balance, Stock Movement, and Low-Stock Reorder threshold alerts',
-        'Accounts Payable (AP) Aging and Capital Asset Valuation across all branches'
+        'Live Stock Balance, Stock Movement, AP Aging, and Capital Asset Valuation'
       ]
     }
   ];
@@ -250,9 +250,9 @@ const WhySavoryOps = () => {
       legacy: 'Separate desktop accounting software needed'
     },
     {
-      feature: '30+ Business Intelligence Reports',
-      hint: 'Sales, Cancellations, Driver Fleet, Reservations, Menu Matrix, and Stock Ledger',
-      savoryops: '30+ Reports Organized in Central Hub',
+      feature: '40+ Business Intelligence Reports',
+      hint: 'Sales, Loyalty, Gift Cards, Cashback, Gateway, Cancellations, Reservations & Stock Ledger',
+      savoryops: '40+ Reports Organized in Central Hub',
       toast: 'Standard sales reporting only',
       square: 'Basic summary charts',
       legacy: 'Static daily close printouts'

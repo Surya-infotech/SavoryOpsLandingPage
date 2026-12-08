@@ -14,7 +14,8 @@ const Benefits = () => {
     'Menu-assigned KOT stations with automatic combo item splitting & Bluetooth printing',
     'Timezone-aware branch operating hours & selective after-hours ordering controls',
     'Multi-business and multi-branch management with branch-level pricing, tax & hours control',
-    '30+ real-time reports including Register Shifts & 7-day Table Turn Heatmaps',
+    'Built-in HRMS (Shift Scheduling, Time Clock, Leave & Payroll) + Loyalty, Memberships, Gift Cards & Cashback',
+    '40+ real-time reports including Register Shifts, Loyalty, Gift Card Liability & 7-day Table Turn Heatmaps',
     'Direct commission-free Customer Website & 6-in-1 Employee Mobile App'
   ];
 
