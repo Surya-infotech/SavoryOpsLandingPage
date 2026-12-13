@@ -4,6 +4,7 @@ import { Box, CircularProgress } from '@mui/material';
 import Footer from './components/Footer';
 import Navigation from './components/Navigation';
 import DemoRequestModal from './components/DemoRequestModal';
+import ErrorBoundary from './components/ErrorBoundary';
 import ScrollToTopButton from './components/ScrollToTop';
 import { LanguageProvider } from './context/LanguageContext.jsx';
 import { useAppSettings } from './context/AppSettingsContext.jsx';
@@ -181,11 +182,13 @@ const AppContent = () => {
 
 function App() {
   return (
-    <LanguageProvider>
-      <Router>
-        <AppContent />
-      </Router>
-    </LanguageProvider>
+    <ErrorBoundary>
+      <LanguageProvider>
+        <Router>
+          <AppContent />
+        </Router>
+      </LanguageProvider>
+    </ErrorBoundary>
   );
 }
 

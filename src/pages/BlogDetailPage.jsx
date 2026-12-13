@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
+import DOMPurify from 'dompurify';
 import {
   Container,
   Box,
@@ -320,7 +321,7 @@ const BlogDetailPage = () => {
                 </div>
                 <ul>
                   {post.keyTakeaways.map((takeaway, idx) => (
-                    <li key={idx} dangerouslySetInnerHTML={{ __html: takeaway }} />
+                    <li key={idx} dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(takeaway) }} />
                   ))}
                 </ul>
               </div>
@@ -338,12 +339,12 @@ const BlogDetailPage = () => {
                 {section.callout && (
                   <div className={`article-callout-box ${section.callout.type || 'info'}`}>
                     {section.callout.title && <div className="callout-title">{section.callout.title}</div>}
-                    <p dangerouslySetInnerHTML={{ __html: section.callout.text }} />
+                    <p dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(section.callout.text) }} />
                   </div>
                 )}
 
                 {section.paragraphs && section.paragraphs.map((p, idx) => (
-                  <p key={idx} dangerouslySetInnerHTML={{ __html: p }} />
+                  <p key={idx} dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(p) }} />
                 ))}
 
                 {section.quote && (
@@ -356,7 +357,7 @@ const BlogDetailPage = () => {
                 {section.bulletPoints && section.bulletPoints.length > 0 && (
                   <ul>
                     {section.bulletPoints.map((bp, bpIdx) => (
-                      <li key={bpIdx} dangerouslySetInnerHTML={{ __html: bp }} />
+                      <li key={bpIdx} dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(bp) }} />
                     ))}
                   </ul>
                 )}
@@ -375,7 +376,7 @@ const BlogDetailPage = () => {
                         {section.table.rows.map((row, rIdx) => (
                           <tr key={rIdx}>
                             {row.map((cell, cIdx) => (
-                              <td key={cIdx} dangerouslySetInnerHTML={{ __html: cell }} />
+                              <td key={cIdx} dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(cell) }} />
                             ))}
                           </tr>
                         ))}
@@ -385,7 +386,7 @@ const BlogDetailPage = () => {
                 )}
 
                 {section.paragraphsAfterTable && section.paragraphsAfterTable.map((p, idx) => (
-                  <p key={idx} dangerouslySetInnerHTML={{ __html: p }} />
+                  <p key={idx} dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(p) }} />
                 ))}
               </section>
             ))}
