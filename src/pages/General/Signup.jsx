@@ -177,6 +177,7 @@ const OwnerSignUp = () => {
 
             const signupResponse = await fetch(`${BackendPath}/General/owner/Signup`, {
                 method: "POST",
+                credentials: "include",
                 headers: { "Content-Type": "application/json", "x-user": "admin" },
                 body: JSON.stringify(signupBody),
             });

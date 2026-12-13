@@ -120,6 +120,7 @@ const OwnerLogin = () => {
 
             const response = await fetch(endpoint, {
                 method: 'POST',
+                credentials: 'include',
                 headers: { 'Content-Type': 'application/json', "x-user": "admin" },
                 body: JSON.stringify({
                     email: emailToUse,
