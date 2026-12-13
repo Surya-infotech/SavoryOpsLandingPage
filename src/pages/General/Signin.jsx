@@ -23,7 +23,7 @@ const OwnerLogin = () => {
     const host = import.meta.env.VITE_HOST;
     const hosturl = import.meta.env.VITE_HOST_URL;
     const HOME_URL = import.meta.env.VITE_HOME_URL || '/';
-    const IS_DEMO_ENABLED = import.meta.env.DEV;
+    const IS_DEMO_ENABLED = true;
     const demoOwnerEmail = IS_DEMO_ENABLED ? import.meta.env.VITE_DEMO_OWNER_EMAIL : '';
     const demoOwnerPassword = IS_DEMO_ENABLED ? import.meta.env.VITE_DEMO_OWNER_PASSWORD : '';
     const demoManagerEmail = IS_DEMO_ENABLED ? import.meta.env.VITE_DEMO_MANAGER_EMAIL : '';
