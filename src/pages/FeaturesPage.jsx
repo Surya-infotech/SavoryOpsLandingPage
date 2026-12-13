@@ -72,6 +72,7 @@ import { Link } from 'react-router-dom';
 import SystemEcosystem from '../components/HomeSections/SystemEcosystem';
 import SEOHead from '../components/SEO/SEOHead';
 import { useAppSettings } from '../context/AppSettingsContext.jsx';
+import { openDemoRequestModal } from '../utils/demoModalEvent';
 import '../styles/pages/featurespage.scss';
 
 const ICON_SIZE = { fontSize: 24 };
@@ -762,8 +763,8 @@ const FeaturesPage = () => {
               Start Free 14-Day Trial
             </Button>
             <Button
-              component={Link}
-              to="/contact-us"
+              type="button"
+              onClick={() => openDemoRequestModal('features_page')}
               variant="outlined"
               className="hero-secondary-btn"
             >

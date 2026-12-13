@@ -3,6 +3,7 @@ import { Navigate, Route, BrowserRouter as Router, Routes, useLocation } from 'r
 import { Box, CircularProgress } from '@mui/material';
 import Footer from './components/Footer';
 import Navigation from './components/Navigation';
+import DemoRequestModal from './components/DemoRequestModal';
 import ScrollToTopButton from './components/ScrollToTop';
 import { LanguageProvider } from './context/LanguageContext.jsx';
 import { useAppSettings } from './context/AppSettingsContext.jsx';
@@ -171,6 +172,7 @@ const AppContent = () => {
       </Suspense>
 
       {!isAuthPage && <Footer />}
+      {!isAuthPage && <DemoRequestModal />}
 
       {!isAuthPage && <ScrollToTopButton show={scrollTop > 300} onClick={scrollToTop} />}
     </div>

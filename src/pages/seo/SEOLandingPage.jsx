@@ -13,6 +13,7 @@ import {
 import SEOHead from '../../components/SEO/SEOHead';
 import FoodCostCalculator from '../../components/SEO/FoodCostCalculator';
 import keywordsData from '../../data/keywords.json';
+import { openDemoRequestModal } from '../../utils/demoModalEvent';
 import CheckCircleOutlineIcon from '@mui/icons-material/CheckCircleOutline';
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import StarIcon from '@mui/icons-material/Star';
@@ -93,8 +94,8 @@ const SEOLandingPage = ({ clusterId }) => {
               Start Free 14-Day Trial
             </Button>
             <Button
-              component={Link}
-              to="/contact-us"
+              type="button"
+              onClick={() => openDemoRequestModal(`seo_${cluster.id}`)}
               variant="outlined"
               className="btn-secondary"
             >
@@ -374,8 +375,8 @@ const SEOLandingPage = ({ clusterId }) => {
               Start Free 14-Day Trial
             </Button>
             <Button
-              component={Link}
-              to="/contact-us"
+              type="button"
+              onClick={() => openDemoRequestModal(`seo_footer_${cluster.id}`)}
               variant="outlined"
               className="btn-cta-secondary"
             >

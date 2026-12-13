@@ -26,6 +26,7 @@ import {
 import { Link } from 'react-router-dom';
 import SEOHead from '../components/SEO/SEOHead';
 import { useAppSettings } from '../context/AppSettingsContext.jsx';
+import { openDemoRequestModal } from '../utils/demoModalEvent';
 
 const AboutUs = () => {
   const { softwareName } = useAppSettings();
@@ -152,8 +153,8 @@ const AboutUs = () => {
               Start Free 14-Day Trial
             </Button>
             <Button
-              component={Link}
-              to="/contact-us"
+              type="button"
+              onClick={() => openDemoRequestModal('about_hero')}
               variant="outlined"
               className="hero-secondary-btn"
             >
@@ -753,8 +754,8 @@ const AboutUs = () => {
                 Start Free Trial Today
               </Button>
               <Button
-                component={Link}
-                to="/contact-us"
+                type="button"
+                onClick={() => openDemoRequestModal('about_cta')}
                 variant="outlined"
                 className="btn-outline-white"
               >

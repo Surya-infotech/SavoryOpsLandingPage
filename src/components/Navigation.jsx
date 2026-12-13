@@ -39,6 +39,7 @@ import {
 import { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useAppSettings } from '../context/AppSettingsContext.jsx';
+import { openDemoRequestModal } from '../utils/demoModalEvent';
 
 const Navigation = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -891,7 +892,8 @@ const Navigation = () => {
           <Box sx={{ display: 'flex', alignItems: 'center', gap: 2, flexShrink: 0 }}>
             <Box
               component="button"
-              onClick={() => handleItemClick('/signup')}
+              type="button"
+              onClick={() => openDemoRequestModal('navbar_top_banner')}
               sx={{
                 background: 'none',
                 border: 'none',

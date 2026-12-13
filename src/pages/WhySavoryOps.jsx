@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { openDemoRequestModal } from '../utils/demoModalEvent';
 import {
   Box,
   Container,
@@ -382,8 +383,8 @@ const WhySavoryOps = () => {
               Start Free 14-Day Trial
             </Button>
             <Button
-              component={Link}
-              to="/contact-us"
+              type="button"
+              onClick={() => openDemoRequestModal('why_savoryops_hero')}
               variant="outlined"
               className="hero-secondary-btn"
             >
@@ -694,8 +695,8 @@ const WhySavoryOps = () => {
                 Start Free Trial Today
               </Button>
               <Button
-                component={Link}
-                to="/contact-us"
+                type="button"
+                onClick={() => openDemoRequestModal('why_savoryops_cta')}
                 variant="outlined"
                 className="btn-outline-white"
               >

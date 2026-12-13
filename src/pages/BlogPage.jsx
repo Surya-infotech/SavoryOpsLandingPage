@@ -1,5 +1,6 @@
 import { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
+import { openDemoRequestModal } from '../utils/demoModalEvent';
 import {
   Container,
   Box,
@@ -294,8 +295,8 @@ const BlogPage = () => {
                 Start Free Trial Today
               </Button>
               <Button
-                component={Link}
-                to="/contact-us"
+                type="button"
+                onClick={() => openDemoRequestModal('blog_page')}
                 variant="outlined"
                 className="btn-outline-white"
               >

@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { useParams, Link, Navigate } from 'react-router-dom';
+import { openDemoRequestModal } from '../utils/demoModalEvent';
 import {
   Box,
   Button,
@@ -349,8 +350,8 @@ const FeatureDetailPage = () => {
               {feature.ctaText || 'Start Free 14-Day Trial'}
             </Button>
             <Button
-              component={Link}
-              to="/contact-us"
+              type="button"
+              onClick={() => openDemoRequestModal('feature_detail_page')}
               variant="outlined"
               className="btn-secondary"
             >
