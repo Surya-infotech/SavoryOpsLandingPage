@@ -88,6 +88,7 @@ export const getPlanLimits = (plan) => {
  * Module display labels map
  */
 const MODULE_DISPLAY_NAMES = {
+  pos: 'POS Terminal & Billing',
   inventory: 'Inventory Management',
   finance: 'Finance & Expense Management',
   hrms: 'HRMS (Staff Management)',
