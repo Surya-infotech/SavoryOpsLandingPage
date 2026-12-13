@@ -23,10 +23,11 @@ const OwnerLogin = () => {
     const host = import.meta.env.VITE_HOST;
     const hosturl = import.meta.env.VITE_HOST_URL;
     const HOME_URL = import.meta.env.VITE_HOME_URL || '/';
-    const demoOwnerEmail = import.meta.env.VITE_DEMO_OWNER_EMAIL;
-    const demoOwnerPassword = import.meta.env.VITE_DEMO_OWNER_PASSWORD;
-    const demoManagerEmail = import.meta.env.VITE_DEMO_MANAGER_EMAIL;
-    const demoManagerPassword = import.meta.env.VITE_DEMO_MANAGER_PASSWORD;
+    const IS_DEMO_ENABLED = import.meta.env.DEV;
+    const demoOwnerEmail = IS_DEMO_ENABLED ? import.meta.env.VITE_DEMO_OWNER_EMAIL : '';
+    const demoOwnerPassword = IS_DEMO_ENABLED ? import.meta.env.VITE_DEMO_OWNER_PASSWORD : '';
+    const demoManagerEmail = IS_DEMO_ENABLED ? import.meta.env.VITE_DEMO_MANAGER_EMAIL : '';
+    const demoManagerPassword = IS_DEMO_ENABLED ? import.meta.env.VITE_DEMO_MANAGER_PASSWORD : '';
     const superAdminUrl = import.meta.env.VITE_SUPERADMIN_URL;
     const [alertMessage, setAlertMessage] = useState("");
     const [isLanguageDropdownVisible, setLanguageDropdownVisible] = useState(false);
@@ -886,69 +887,71 @@ const OwnerLogin = () => {
                     </div>
                 </div>
 
-                <div className="demo-credentials-section">
-                    <div className="demo-section-header">
-                        <span className="divider-line"></span>
-                        <span className="demo-badge">{translations.demoLogin}</span>
-                        <span className="divider-line"></span>
-                    </div>
-                    <div className="demo-buttons-grid">
-                        {loginType === 'manager' ? (
+                {IS_DEMO_ENABLED && (demoOwnerEmail || demoManagerEmail) && (
+                    <div className="demo-credentials-section">
+                        <div className="demo-section-header">
+                            <span className="divider-line"></span>
+                            <span className="demo-badge">{translations.demoLogin}</span>
+                            <span className="divider-line"></span>
+                        </div>
+                        <div className="demo-buttons-grid">
+                            {loginType === 'manager' ? (
+                                <button
+                                    type="button"
+                                    id="demo-manager-button"
+                                    className="demo-btn demo-manager-btn"
+                                    onClick={handleDemoManagerLogin}
+                                    disabled={isLoading}
+                                    title={translations.demoManagerTitle}
+                                >
+                                    {isLoading && activeDemoType === 'manager' ? (
+                                        <>
+                                            <span className="demo-spinner"></span>
+                                            <span>{translations.signingin}</span>
+                                        </>
+                                    ) : (
+                                        <>
+                                            <BadgeIcon className="demo-btn-icon" />
+                                            <span>{translations.demoManager}</span>
+                                        </>
+                                    )}
+                                </button>
+                            ) : (
+                                <button
+                                    type="button"
+                                    id="demo-owner-button"
+                                    className="demo-btn demo-owner-btn"
+                                    onClick={handleDemoOwnerLogin}
+                                    disabled={isLoading}
+                                    title={translations.demoOwnerTitle}
+                                >
+                                    {isLoading && activeDemoType === 'owner' ? (
+                                        <>
+                                            <span className="demo-spinner"></span>
+                                            <span>{translations.signingin}</span>
+                                        </>
+                                    ) : (
+                                        <>
+                                            <StorefrontIcon className="demo-btn-icon" />
+                                            <span>{translations.demoOwner}</span>
+                                        </>
+                                    )}
+                                </button>
+                            )}
                             <button
                                 type="button"
-                                id="demo-manager-button"
-                                className="demo-btn demo-manager-btn"
-                                onClick={handleDemoManagerLogin}
+                                id="demo-superadmin-button"
+                                className="demo-btn demo-superadmin-btn"
+                                onClick={handleRedirectSuperAdmin}
                                 disabled={isLoading}
-                                title={translations.demoManagerTitle}
+                                title={translations.demoSuperAdminTitle}
                             >
-                                {isLoading && activeDemoType === 'manager' ? (
-                                    <>
-                                        <span className="demo-spinner"></span>
-                                        <span>{translations.signingin}</span>
-                                    </>
-                                ) : (
-                                    <>
-                                        <BadgeIcon className="demo-btn-icon" />
-                                        <span>{translations.demoManager}</span>
-                                    </>
-                                )}
+                                <AdminPanelSettingsIcon className="demo-btn-icon" />
+                                <span>{translations.demoSuperAdmin}</span>
                             </button>
-                        ) : (
-                            <button
-                                type="button"
-                                id="demo-owner-button"
-                                className="demo-btn demo-owner-btn"
-                                onClick={handleDemoOwnerLogin}
-                                disabled={isLoading}
-                                title={translations.demoOwnerTitle}
-                            >
-                                {isLoading && activeDemoType === 'owner' ? (
-                                    <>
-                                        <span className="demo-spinner"></span>
-                                        <span>{translations.signingin}</span>
-                                    </>
-                                ) : (
-                                    <>
-                                        <StorefrontIcon className="demo-btn-icon" />
-                                        <span>{translations.demoOwner}</span>
-                                    </>
-                                )}
-                            </button>
-                        )}
-                        <button
-                            type="button"
-                            id="demo-superadmin-button"
-                            className="demo-btn demo-superadmin-btn"
-                            onClick={handleRedirectSuperAdmin}
-                            disabled={isLoading}
-                            title={translations.demoSuperAdminTitle}
-                        >
-                            <AdminPanelSettingsIcon className="demo-btn-icon" />
-                            <span>{translations.demoSuperAdmin}</span>
-                        </button>
+                        </div>
                     </div>
-                </div>
+                )}
             </div>
         </div>
     </>);
