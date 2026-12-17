@@ -294,7 +294,7 @@ const FEATURES = [
     icon: <GiftCardIcon />,
     title: 'Gift Cards & Cashback Wallet',
     description:
-      'Sell & reload PIN-protected digital/physical gift cards and run Happy-Hour & First-Order cashback rules into customer wallets.',
+      'Sell & redeem QR-verified gift cards and run Happy-Hour & First-Order cashback rules into customer wallets.',
   },
   {
     id: 'referral-system',

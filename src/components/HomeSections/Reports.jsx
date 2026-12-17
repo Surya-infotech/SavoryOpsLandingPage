@@ -198,7 +198,7 @@ const REPORTS = [
     icon: <GiftCardReportIcon />,
     title: 'Gift Card Liability Report',
     description:
-      'Monitor issued digital and physical gift cards, reloads, redemptions, and outstanding unredeemed liability balances.',
+      'Monitor issued gift cards, redemptions, and outstanding unredeemed liability balances.',
   },
   {
     id: 'cashback-wallet-report',

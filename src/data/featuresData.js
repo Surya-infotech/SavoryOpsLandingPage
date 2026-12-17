@@ -1456,7 +1456,7 @@ export const FEATURES_DATA = {
     features: [
       'Role-Adaptive UI Morphing: Dynamic interface rendering based on JWT authenticated staff role permissions.',
       'Waiter Mode & Guest Insights: Visual floor plan table selector, digital catalog ordering, Waiter Call alert banners, and Customer 360° Guest Insights.',
-      'Cashier Mode: Portable billing terminal with QR Scanner, Pay-by-QR Payment Links, Coupons, Loyalty Redemption, Gift Card Issuance/Reload, station Register Shift bar (Cash In/Out, Drawer Summary & Z-Reports), and thermal printer sync.',
+      'Cashier Mode: Portable billing terminal with QR Scanner, Pay-by-QR Payment Links, Coupons, Loyalty Redemption, Gift Card Issuance, station Register Shift bar (Cash In/Out, Drawer Summary & Z-Reports), and thermal printer sync.',
       'Built-In Employee HRMS: Mobile Time Clock check-in/out, My Schedule & Shift Swaps, and downloadable My Payslips.',
       'Head Chef & Line Chef Modes: Kitchen queue management with preparation timing alerts, station bottleneck tracking, and 1-tap item bumping to "Ready" status.',
       'Host / Greeter Mode: Create and manage table reservations with visual Floor Plan Picker, reservation deposit tracking, and seating allocation.',
@@ -2033,7 +2033,7 @@ export const FEATURES_DATA = {
     ],
     features: [
       'Triple Gateway Support: Pre-integrated with Stripe, Razorpay, and PayPal with modular gateway activation controls.',
-      'Customer Online Checkout & Reservation Deposits: Accept online payments for delivery/takeaway/QR orders, Gift Card purchases & reloads, and Table Reservation deposits.',
+      'Customer Online Checkout & Reservation Deposits: Accept online payments for delivery/takeaway/QR orders, Gift Card purchases, and Table Reservation deposits.',
       'Pay-by-QR Payment Links in Employee App: Cashiers generate instant Pay-by-QR links at the table or counter for seamless contactless diner settlement.',
       'Owner Self-Purchase Portal: Restaurant owners browse subscription tiers, select monthly or yearly billing, and complete checkout in seconds.',
       'Modular Addon Purchases: Purchase additional branch licenses and premium modules without contacting sales.',
@@ -2368,35 +2368,34 @@ export const FEATURES_DATA = {
     badge: 'Prepaid Revenue & Wallets',
     title: 'Restaurant Gift Cards & Cashback Wallet Software',
     metaTitle: 'Restaurant Gift Cards & Cashback Wallet Software | SavoryOps',
-    metaDescription: 'Sell and reload PIN-protected digital and physical gift cards, launch Happy-Hour and First-Order cashback rules, and track liabilities with Gift Card & Cashback Wallet Reports.',
+    metaDescription: 'Sell and redeem QR-verified gift cards, launch Happy-Hour and First-Order cashback rules, and track liabilities with Gift Card & Cashback Wallet Reports.',
     primaryKeyword: 'Restaurant Gift Card and Cashback Software',
     secondaryKeywords: [
-      'restaurant digital gift cards',
+      'restaurant gift cards',
       'restaurant cashback wallet',
-      'pos gift card issuance and reload',
+      'pos gift card issuance and redemption',
       'happy hour cashback restaurant',
       'gift card liability report'
     ],
-    h1: 'Branded Digital & Physical Gift Cards + Automated Cashback Wallets',
-    subtitle: 'Drive upfront prepaid revenue with PIN-protected gift cards and bring guests back with automated Happy-Hour, First-Order, and channel-targeted cashback rules.',
-    overview: 'Unlock upfront cash flow and repeat dining visits with SavoryOps Gift Cards and Cashback Wallets. Issue or reload digital and physical gift cards online or right at the POS counter—complete with encrypted card codes, QR tokens, PIN protection, and gift-for-someone-else delivery. Pair gift cards with automated Cashback Rules supporting Happy Hours, First-Order-Only bonuses, channel/order-type targeting, and real-time Gift Card Liability and Cashback Wallet Reports.',
+    h1: 'Branded Gift Cards + Automated Cashback Wallets',
+    subtitle: 'Drive upfront prepaid revenue with QR-verified gift cards and bring guests back with automated Happy-Hour, First-Order, and channel-targeted cashback rules.',
+    overview: 'Unlock upfront cash flow and repeat dining visits with SavoryOps Gift Cards and Cashback Wallets. Issue and redeem gift cards online or right at the POS counter—complete with encrypted card codes and signed QR tokens. Pair gift cards with automated Cashback Rules supporting Happy Hours, First-Order-Only bonuses, channel/order-type targeting, and real-time Gift Card Liability and Cashback Wallet Reports.',
     benefits: [
-      { title: 'Digital & Physical Gift Cards', desc: 'Sell online or issue/reload in-store from Owner POS and the Employee App with QR tokens and PIN-lock security.' },
-      { title: 'Gift-to-a-Friend Experience', desc: 'Diners can purchase gift cards for themselves or send them directly to recipients for birthdays and celebrations.' },
+      { title: 'Omnichannel Gift Cards', desc: 'Sell online or issue in-store from Owner POS and the Employee App with signed QR tokens.' },
       { title: 'Happy-Hour & First-Order Cashback', desc: 'Schedule cashback rules by day of week and time window, target first-time guests, and cap max cashback per order.' },
-      { title: 'Liability & Wallet Audit Reports', desc: 'Track issued balances, reloads, redemptions, manual wallet adjustments, and unredeemed liabilities cleanly.' }
+      { title: 'Liability & Wallet Audit Reports', desc: 'Track issued balances, redemptions, and unredeemed liabilities cleanly.' }
     ],
     features: [
-      'Digital and physical Gift Cards with encrypted card codes, QR tokens, PIN verification, and brute-force lockout protection',
-      'Issue, reload, and redeem Gift Cards across Customer Website, Customer App, Owner POS, and Employee App (PosIssueGiftCardModal)',
+      'Gift Cards with encrypted card codes, signed QR tokens, and one-tap code reveal for owners',
+      'Issue and redeem Gift Cards across Customer Website, Customer App, Owner POS, and Employee App',
       'Cashback Rules with Percentage or Fixed rewards, Happy Hours (day-of-week + HH:mm time windows), First-Order-Only & per-customer caps',
       'Channel & Order-Type targeting for cashback across Website, User App, POS, and Employee App',
-      'Customer Wallet Account & Manual Wallet Adjustment controls in Owner Web with full transaction ledgers',
+      'Customer Wallet balance and automated cashback credits in Owner Web with full transaction ledgers',
       'Dedicated Gift Card Liability Report and Cashback Wallet Report in the Owner Panel Report Hub'
     ],
     faqs: [
-      { question: 'Can gift cards be issued and reloaded right at the POS counter?', answer: 'Yes. Staff can issue new digital/physical gift cards and reload existing balances directly from Owner Web POS and the Employee Cashier App.' },
-      { question: 'How are gift cards secured against unauthorized use?', answer: 'Every gift card uses a hashed card code, QR token, and configurable PIN verification with automatic temporary lockout after repeated failed PIN attempts.' },
+      { question: 'Can gift cards be issued and redeemed right at the POS counter?', answer: 'Yes. Staff can issue new gift cards and redeem balances directly from Owner Web POS and the Employee Cashier App.' },
+      { question: 'How are gift cards secured against unauthorized use?', answer: 'Every gift card uses a hashed card code and HMAC-signed QR token for fast, verified redemption at POS and online.' },
       { question: 'How do Cashback Wallet rules work?', answer: 'You can award percentage or fixed cashback into a guest’s wallet based on eligible order spend, restrict rules to Happy Hours or First Orders only, and let guests spend wallet balances on future orders.' }
     ],
     ctaText: 'Start Free 14-Day Trial',

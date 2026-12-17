@@ -586,9 +586,9 @@ const DETAILED_FEATURES = [
     category: 'mobile-apps',
     icon: <GiftCardIcon sx={ICON_SIZE} />,
     title: 'Gift Cards & Cashback Wallet',
-    subtitle: 'Digital Cards & Happy-Hour Cashback',
+    subtitle: 'Gift Cards & Happy-Hour Cashback',
     description:
-      'PIN-protected digital/physical gift cards (issued online & at POS) plus Happy-Hour & First-Order cashback rules with wallet liability reports.'
+      'QR-verified gift cards (issued online & at POS) plus Happy-Hour & First-Order cashback rules with wallet liability reports.'
   },
   {
     id: 'referral-system',

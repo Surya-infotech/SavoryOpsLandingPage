@@ -197,8 +197,8 @@ const RECENTLY_SHIPPED_FEATURES = [
   },
   {
     title: 'Gift Cards & Cashback Wallet',
-    subtitle: 'Digital/Physical Cards & Happy Hours',
-    description: 'Issue & reload PIN-protected gift cards (online & POS), run Happy-Hour and First-Order cashback rules, and track liabilities & wallet balances in real time.',
+    subtitle: 'Gift Cards & Happy Hours',
+    description: 'Issue & redeem QR-verified gift cards (online & POS), run Happy-Hour and First-Order cashback rules, and track liabilities & wallet balances in real time.',
     link: '/features/gift-cards-cashback',
     icon: <CardGiftcardIcon sx={{ fontSize: 24 }} />,
     color: '#8b5cf6'
