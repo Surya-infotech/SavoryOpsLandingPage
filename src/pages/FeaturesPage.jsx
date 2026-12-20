@@ -53,7 +53,10 @@ import {
   Badge as HrmsIcon,
   CardMembership as MembershipIcon,
   EmojiEvents as RewardsIcon,
-  CardGiftcard as GiftCardIcon
+  CardGiftcard as GiftCardIcon,
+  QrCodeScanner as BarcodeIcon,
+  FactCheck as StockCountIcon,
+  ContactPage as Customer360Icon
 } from '@mui/icons-material';
 import {
   Box,
@@ -179,7 +182,27 @@ const DETAILED_FEATURES = [
     title: 'Inventory & Recipe BOM',
     subtitle: 'Ingredient-Level Auto Depletion',
     description:
-      'Bill of Materials (BOM) dish linking, real-time gram-level stock deduction on POS sales, vendor POs, and commissary transfers.'
+      'Bill of Materials (BOM) dish linking, real-time gram-level stock deduction on POS sales, physical stock counts, vendor POs, and commissary transfers.'
+  },
+  {
+    id: 'barcode-scale-labels',
+    priority: 5.3,
+    category: 'pos-kitchen',
+    icon: <BarcodeIcon sx={ICON_SIZE} />,
+    title: 'Barcodes, Scale & Label Studio',
+    subtitle: 'USB/Camera Scan & Weight Selling',
+    description:
+      'USB & camera barcode scanning, EAN-13 scale barcodes, gross/tare weight selling (kg/g/lb), and thermal/ZPL/Bluetooth Barcode Label Studio.'
+  },
+  {
+    id: 'physical-stock-counts',
+    priority: 5.6,
+    category: 'inventory-bom',
+    icon: <StockCountIcon sx={ICON_SIZE} />,
+    title: 'Physical Stock Counts',
+    subtitle: 'Blind Audits & Offline Camera Scan',
+    description:
+      'Run branch stock count sessions with blind-count permissions, variance approvals, USB scanning, and offline mobile camera counting.'
   },
   {
     id: 'food-cost-variance',
@@ -219,9 +242,9 @@ const DETAILED_FEATURES = [
     category: 'mobile-apps',
     icon: <PhoneIcon sx={ICON_SIZE} />,
     title: '6-in-1 Employee Mobile App',
-    subtitle: 'Universal Role-Adaptive App (v4.0.6)',
+    subtitle: 'Universal Role-Adaptive App (v4.0.7)',
     description:
-      '6 staff modes with QR Scanner, Pay-by-QR Links, Coupons, Rewards, Gift Card issuance, Guest Insights, Register Shift Z-Reports, and HRMS Time Clock & Payslips.'
+      '6 staff modes with Camera Barcode & Stock Count scanning (offline queue), Weight Entry, Pay-by-QR Links, Coupons, Rewards, Gift Cards, Guest Insights & HRMS Time Clock.'
   },
   {
     id: 'customer-mobile-app',
@@ -229,9 +252,9 @@ const DETAILED_FEATURES = [
     category: 'mobile-apps',
     icon: <MobileFriendlyIcon sx={ICON_SIZE} />,
     title: 'Customer Mobile App',
-    subtitle: 'Ordering, Loyalty & Wallets (v4.0.6)',
+    subtitle: 'Ordering, Loyalty & Wallets (v4.0.7)',
     description:
-      'Commission-free ordering with HomeMenuShowcase, floating cart, Coupons, Membership Cards, Rewards, Gift Cards & Cashback Wallet, Floor-Plan Reservations & Gateway Checkout.'
+      'Commission-free ordering with HomeMenuShowcase, Weight Selector, Coupons, Membership Cards, Rewards, Gift Card QR & Cashback Wallet, and post-order Bill Pay.'
   },
   {
     id: 'dedicated-restaurant-website',
@@ -241,7 +264,7 @@ const DETAILED_FEATURES = [
     title: 'Dedicated Restaurant Website',
     subtitle: 'White-Label Online Storefront',
     description:
-      'Dedicated restaurant storefront with direct commission-free ordering, Coupons, Membership Perks, Rewards, Gift Cards & Cashback, Reservation Deposits & Gateway Checkout.'
+      'Dedicated storefront with direct ordering, Coupons, Membership Perks, Rewards, Gift Cards & Cashback, Floor-Plan Reservations, and active dine-in OrderPayBillModal.'
   },
   {
     id: 'qr-code-scanning',
@@ -589,6 +612,16 @@ const DETAILED_FEATURES = [
     subtitle: 'Gift Cards & Happy-Hour Cashback',
     description:
       'QR-verified gift cards (issued online & at POS) plus Happy-Hour & First-Order cashback rules with wallet liability reports.'
+  },
+  {
+    id: 'customer-360-crm',
+    priority: 31.8,
+    category: 'multi-tenant-saas',
+    icon: <Customer360Icon sx={ICON_SIZE} />,
+    title: 'Customer 360° & Guest Insights',
+    subtitle: 'Unified Diner CRM & PDF Dossier',
+    description:
+      'Cross-channel guest timeline (Orders, Bookings, Rewards, Gift Cards & Wallet), VIP/allergy tags, Employee App Guest Insights, and 1-click PDF export.'
   },
   {
     id: 'referral-system',

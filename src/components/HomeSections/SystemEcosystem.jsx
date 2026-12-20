@@ -37,14 +37,14 @@ const SYSTEM_MODULES = [
     targetRoles: ['Restaurant Owners', 'General Managers', 'F&B Directors', 'Store Accountants'],
     headline: 'Multi-Station POS, Register Shifts, Live CFD, KOT Routing & 40+ Reports',
     description:
-      'The primary command center for daily restaurant operations and multi-branch control. Manage station-scoped POS billing and Zero-Login Public POS/Customer Display links, station register shifts with Z-Reports, menu-assigned KOT stations with combo sub-item splitting, HRMS attendance & payroll, Loyalty, Memberships, Gift Cards, Cashback, and 40+ reports.',
+      'The primary command center for daily restaurant operations and multi-branch control. Manage multi-station POS with USB/camera barcode & scale scanning, tare-weight items, Label Studio, split-tender checkout, POS PIN Time Clock, Physical Stock Counts, Customer 360° Profiles, HRMS payroll, Loyalty, Gift Cards, Cashback, and 40+ reports.',
     keyCapabilities: [
-      'Multi-Station POS & Station-Wise Register Shifts (Open Float, Cash In/Out, Blind Close & Z-Reports)',
-      'In-Cart Coupons, Loyalty Redemption, Gift Cards, OrderReceiptModal & Bluetooth Thermal Printing',
+      'POS Barcode & Scale Scanning, Tare-Weight Selling, Label Studio (Thermal/ZPL/Bluetooth) & PIN Time Clock',
+      'Split-Tender Checkout (Gift Card, Cashback Wallet, Cash, Card, Gateway) & Register Shift Z-Reports',
+      'Physical Inventory Stock Counts (Blind Counts & Variance Approvals) + Recipe BOM Inventory',
       'Built-In HRMS (Shift Templates, Scheduling, Attendance Timesheets, Leave & Payroll Runs)',
-      'Customer Memberships, Loyalty Rewards, Gift Cards, Cashback Rules & Customer 360° Profiles',
-      'Live Customer Facing Display (CFD) & Menu-Assigned KOT Stations with Combo Sub-Item Splitting',
-      '40+ Executive Reports (Sales, P&L, Coupon Usage, Gateway Transactions, Loyalty, Gift Card Liability & Cashback)'
+      'Customer 360° Profiles (PDF Export), Memberships, Loyalty Rewards, Gift Cards & Cashback Rules',
+      '40+ Executive Reports (Sales, P&L, Coupon Usage, Gateway, Loyalty, Gift Card Liability & Cashback)'
     ],
     primaryLink: '/features/pos-system',
     primaryLinkText: 'Explore POS & Operations',
@@ -64,8 +64,8 @@ const SYSTEM_MODULES = [
       'A standalone, white-labeled customer web portal hosted on custom subdomains or domains. Diners browse dynamic homepage menu showcases, redeem Coupons, Loyalty Rewards, Membership Perks, Gift Cards & Cashback Wallets, pay online or book tables with deposits, call waiters in 1 tap, and download PDF invoices.',
     keyCapabilities: [
       'Dynamic Homepage Menu Showcases & Deals Filtering (Menus, Categories, Items, Combos & Unlimited Meals)',
-      'CouponBox, Loyalty Reward Redemption, Membership Perks, Gift Cards & Cashback Wallet Checkout',
-      'QR Table Call Waiter Modal (5 Service Triggers + 60s Anti-Spam Cooldown) & Add More Items',
+      'Weight-Based Item Ordering, CouponBox, Loyalty, Membership Perks, Gift Cards & Cashback Wallet Checkout',
+      'QR Table Call Waiter (60s Cooldown), Add More Items & Post-Order Bill Pay (OrderPayBillModal)',
       'Table Reservations with Floor Plan Picker, Reservation Deposits & Timezone-Aware Operating Hours',
       'Online Payment Gateway Checkout (Stripe, Razorpay, PayPal) & Centralized Billing/Tax Breakdown',
       'Consolidated Deal Order Views, Verified Reviews & Downloadable HTML/PDF Invoices'
@@ -78,20 +78,20 @@ const SYSTEM_MODULES = [
   },
   {
     id: 'employee-app',
-    name: '6-in-1 Adaptive Staff Mobile App (v4.0.6)',
+    name: '6-in-1 Adaptive Staff Mobile App (v4.0.7)',
     tabLabel: 'Employee App',
     badge: 'Multi-Role Staff Terminal',
     icon: <PhoneIphoneIcon />,
     targetRoles: ['Waiters', 'Cashiers', 'Line Chefs', 'Head Chefs', 'Hosts', 'Delivery Drivers'],
-    headline: '6-in-1 Staff App with Cashier Shifts, HRMS Time Clock, Pay-by-QR & Guest Insights',
+    headline: '6-in-1 Staff App with Stock Counts, Barcode/Weight POS, Pay-by-QR & HRMS',
     description:
-      'One universal native mobile app that dynamically morphs across 6 staff roles—featuring a mobile Cashier Register Shift Bar, Pay-by-QR payment links, Coupons, Rewards & Gift Card issuance, Guest Insights, Host Reservation creation with floor plan picking, and built-in HRMS Time Clock, Schedule & Payslips.',
+      'One universal native mobile app that dynamically morphs across 6 staff roles—featuring mobile Camera Barcode & Physical Stock Count scanning (with offline queue), Cashier Register Shift Bar, Weight Entry, Pay-by-QR links, Coupons, Rewards, Gift Cards & Cashback checkout, live Guest Insights, Host Reservations, and built-in HRMS Time Clock, Schedule & Payslips.',
     keyCapabilities: [
-      'Cashier Mode: Shift Bar (Z-Reports & Cash In/Out), QR Scanner, Coupons, Loyalty, Gift Cards & Pay-by-QR Link',
+      'Cashier Mode: Shift Bar (Z-Reports), Camera Barcode & Weight Entry, Coupons, Rewards, Gift Cards, Cashback & Pay-by-QR',
+      'Mobile Physical Stock Counts: Stock Count List & Camera Barcode Scan with Offline Queue Sync',
       'HRMS Self-Service: Time Clock Attendance, My Schedule & Shift Swaps, and My Payslips',
-      'Waiter & Guest Insights: Live Call Alerts ("On My Way"), Table Orders & Customer 360° Guest Insights',
-      'Host Mode: Add & Manage Table Reservations with Floor Plan Picker & Deposit Tracking',
-      'Head Chef & Line Chef Modes: Station KDS Queue, Ticket Bumping & Kitchen Management',
+      'Waiter & Guest Insights: Live Call Alerts ("On My Way"), Customer Search & live Guest Insight Strip',
+      'Host & Kitchen Modes: Floor-Plan Reservations with Deposits + Station KDS Queue & Bumping',
       'Delivery Mode & Branch Hours: GPS Delivery Routing, Doorstep Completion & Operating Hours Sync'
     ],
     primaryLink: '/features/employee-mobile-app',
@@ -102,19 +102,19 @@ const SYSTEM_MODULES = [
   },
   {
     id: 'user-app',
-    name: 'Customer & Diner Mobile App (v4.0.6)',
+    name: 'Customer & Diner Mobile App (v4.0.7)',
     tabLabel: 'Customer App',
     badge: 'Native Diner Experience',
     icon: <QrCodeScannerIcon />,
     targetRoles: ['In-House Diners', 'Takeout Guests', 'Delivery Customers', 'Loyalty Members'],
-    headline: 'Menu Showcases, Memberships, Rewards, Gift Cards, Cashback & Live Tracking',
+    headline: 'Menu Showcases, Weight Ordering, Wallets, Bill Pay & Live Tracking',
     description:
-      'Empower diners with contactless QR table ordering, 1-tap Call Waiter assistance, HomeMenuShowcase sections, dedicated CartScreen with Coupons, Membership Perks, Loyalty Rewards, Gift Cards & Cashback Wallets, online gateway checkout, floor-plan table reservations, and real-time 5-stage order tracking.',
+      'Empower diners with contactless QR table ordering, 1-tap Call Waiter assistance, HomeMenuShowcase sections, Weight Selector ordering, CartScreen with Coupons, Membership Perks, Loyalty Rewards, Gift Card QR & Cashback Wallet, online gateway checkout & post-order Bill Pay (OrderPayBillModal), floor-plan table reservations, and real-time 5-stage order tracking.',
     keyCapabilities: [
-      'HomeMenuShowcase & ShowcaseDetails for Featured Menus, Categories, Dishes & Value Bundles',
+      'HomeMenuShowcase & ShowcaseDetails for Featured Menus, Categories, Dishes & Weight-Sold Items',
       'CartScreen & Checkout: Coupons, Membership Perks, Loyalty Redemptions, Gift Cards & Cashback Wallet',
-      'Digital Membership Cards, Rewards History, Gift Card Wallet & Online Gateway Checkout',
-      'Table Reservations with Visual Floor Plan Picker, Deposits & QR Table Waiter Call (60s Cooldown)',
+      'Digital Membership Cards, Gift Card QR Details, Cashback Wallet Ledger & Online Gateway Checkout',
+      'QR Table Waiter Call (60s Cooldown), Floor-Plan Reservations & Post-Order Bill Pay (OrderPayBillModal)',
       'Live 5-Stage Order Tracker: Placed → Preparing in Kitchen → Ready → On The Way → Delivered',
       'Passwordless Phone Number & AWS SNS SMS OTP Login with BranchSelection & HTML/PDF Invoices'
     ],

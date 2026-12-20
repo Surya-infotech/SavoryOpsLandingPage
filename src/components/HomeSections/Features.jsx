@@ -40,6 +40,9 @@ import {
   CardMembership as MembershipIcon,
   EmojiEvents as RewardsIcon,
   CardGiftcard as GiftCardIcon,
+  QrCodeScanner as BarcodeIcon,
+  FactCheck as StockCountIcon,
+  ContactPage as Customer360Icon,
 } from '@mui/icons-material';
 import { Box, Button, Card, CardContent, Chip, Container, Typography } from '@mui/material';
 import { useMemo } from 'react';
@@ -95,7 +98,23 @@ const FEATURES = [
     icon: <InventoryIcon />,
     title: 'Inventory & Recipe BOM',
     description:
-      'Real-time raw ingredient tracking, recipe-level stock depletion on POS orders, supplier POs, and inter-branch transfers.',
+      'Real-time raw ingredient tracking, recipe-level stock depletion on POS orders, physical stock counts, supplier POs, and inter-branch transfers.',
+  },
+  {
+    id: 'barcode-scale-labels',
+    priority: 3.3,
+    icon: <BarcodeIcon />,
+    title: 'Barcodes, Scale & Label Studio',
+    description:
+      'USB & camera barcode scanning, EAN-13 scale barcodes, sold-by-weight tare pricing (kg/g/lb), and thermal/ZPL/Bluetooth label printing.',
+  },
+  {
+    id: 'physical-stock-counts',
+    priority: 3.6,
+    icon: <StockCountIcon />,
+    title: 'Physical Stock Counts',
+    description:
+      'Blind-count inventory audits, variance cost approvals, USB scanning, and offline-capable mobile camera counting in Employee App.',
   },
 
   // Tier 2: Ordering & Customer Experience
@@ -295,6 +314,14 @@ const FEATURES = [
     title: 'Gift Cards & Cashback Wallet',
     description:
       'Sell & redeem QR-verified gift cards and run Happy-Hour & First-Order cashback rules into customer wallets.',
+  },
+  {
+    id: 'customer-360-crm',
+    priority: 21.8,
+    icon: <Customer360Icon />,
+    title: 'Customer 360° CRM & Wallets',
+    description:
+      'Unified guest timeline, 1-click PDF dossier export, staff Guest Insight Strip, plus full Gift Card & Cashback ledgers.',
   },
   {
     id: 'referral-system',

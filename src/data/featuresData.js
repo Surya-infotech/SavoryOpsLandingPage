@@ -59,7 +59,9 @@ export const FEATURES_DATA = {
       'Purchase Orders & Inward Receiving: Generate supplier purchase orders, track order fulfillment, log delivery invoices, and update stock counts with weighted average costs.',
       'Supplier & Vendor Management: Maintain vendor profiles, contact details, payment terms, tax/GST registrations, and purchase history.',
       'Inter-Branch & Commissary Stock Transfers: Dispatch ingredients from central commissary kitchens to satellite outlets with transfer status tracking and receiving verification.',
-      'Stock Adjustments & Wastage Audits: Log physical stock count variances, prep burns, expiration losses, and kitchen waste with dedicated reason codes.',
+      'Stock Adjustments & Wastage Audits: Log prep burns, expiration losses, and kitchen waste with dedicated reason codes.',
+      'Physical Stock Count Sessions & Mobile Scanning: Run blind or standard stock counts with variance cost audits, manager approvals, USB barcode scanning, and offline-capable mobile camera counting.',
+      'Ingredient Barcodes & Label Studio: Assign primary and multi-pack barcodes to raw ingredients and print thermal/ZPL/Bluetooth prep labels.',
       'Units of Measurement (UOM) & Conversions: Configure base measurement units (kg, g, L, ml, pcs, dozens, packs) with automated conversion ratios.',
       'Ingredient Categorization: Organize raw materials into clear categories like Produce, Meats, Dairy, Spices, Bakery, Dry Stores, and Packaging.',
       'Real-Time Inventory Dashboard: Live overview of total stock valuation, low-stock alerts, consumption velocity, and fast-depleting ingredients.',
@@ -281,18 +283,18 @@ export const FEATURES_DATA = {
     secondaryKeywords: ['restaurant pos software', 'pos restaurant management system', 'full service restaurant pos'],
     h1: 'High-Speed Restaurant POS Billing Built for Peak Rushes',
     subtitle: 'Engineered for high-volume dining, quick service, bars, and cafes. Split checks, manage floor plans, and settle bills in seconds.',
-    overview: 'Front-of-house speed directly dictates guest satisfaction and table turnover. SavoryOps POS provides intuitive touch billing, custom modifier popups, in-cart coupon validation & available coupon drawers, station register shifts with Z-Reports, 0ms Customer Facing Display (CFD) sync, and integrated payment processing freedom.',
+    overview: 'Front-of-house speed directly dictates guest satisfaction and table turnover. SavoryOps POS provides intuitive touch billing, USB/camera barcode & EAN-13 scale scanning, weight-based tare pricing (kg/g/lb), custom modifier popups, in-cart coupon/loyalty/gift-card/cashback split-tender checkout, station register shifts with Z-Reports, shared terminal PIN Time Clock, 0ms Customer Facing Display (CFD) sync, and integrated payment processing freedom.',
     benefits: [
-      { title: 'Lightning Fast Billing', desc: 'Ring up orders in 3 taps with optimized item layouts, quick modifiers, and one-tap coupon application.' },
-      { title: 'Visual Floor Plans', desc: 'Track table occupancy, turn times, and guest counts with real-time floor status.' },
+      { title: 'Lightning Fast Billing & Barcodes', desc: 'Ring up orders via touch, USB HID scanners, or camera barcode scanning—including quick-assigning unmapped barcodes and tare-weight selling.' },
+      { title: 'Split-Tender & Gift Card Checkout', desc: 'Combine Gift Cards, Cashback Wallet balances, Cash, Card, and Gateway QR in a single seamless settlement.' },
       { title: 'Receipt Modal & Bluetooth Printing', desc: 'Preview itemized order receipts and print directly via USB, LAN, or Bluetooth ESC/POS thermal printers.' },
-      { title: 'Processor Freedom', desc: 'No payment lock-in; connect your preferred merchant account without penalties.' }
+      { title: 'Built-In POS Time Clock & Shifts', desc: 'Staff clock in/out or log breaks right at the counter POS with 4-digit PINs alongside station Register Shift Z-Reports.' }
     ],
     features: [
-      'Interactive visual dining room layout with color-coded seating timers',
-      'In-cart Coupon selector with live eligibility checks, savings preview, and manual promo code entry',
-      'Station-scoped Register Shifts (opening float, Cash In/Out, blind close & Z-Reports)',
-      'Universal printer compatibility (USB, Ethernet LAN, Wi-Fi, and Bluetooth thermal ESC/POS printers)'
+      'Interactive visual dining room layout with color-coded seating timers and POS Terminal PIN Time Clock',
+      'USB HID & Camera Barcode Scanning, EAN-13 Weight/Price Scale Barcodes, Quick-Assign Barcodes & Sold-by-Weight Tare Modal',
+      'In-cart Coupon, Loyalty, Gift Card & Cashback Wallet split-payment checkout alongside station Register Shift Z-Reports',
+      'Universal printer compatibility (USB, Ethernet LAN, Wi-Fi, and Bluetooth thermal ESC/POS & label printers)'
     ],
     faqs: [
       { question: 'Can I use SavoryOps on my existing iPads and Android tablets?', answer: 'Yes. SavoryOps is completely hardware-agnostic and runs on iPads, Android tablets, Windows touch terminals, and Mac browsers.' },
@@ -389,6 +391,8 @@ export const FEATURES_DATA = {
     ],
     features: [
       'Drag-and-drop category and item sorting for fast cashier navigation',
+      'Sold-by-weight item configuration (kg, g, lb) with tare support and primary/multi-pack item barcodes',
+      'Built-in Barcode Label Studio for printing thermal (40×30mm to 100×50mm), ZPL, and Bluetooth item labels',
       'Allergen declarations and high-resolution photo uploads for QR menus',
       'Time-based menu scheduling (Breakfast, Lunch, Dinner, Happy Hour)',
       'Branch-wise catalog overrides for regional availability'
@@ -1455,8 +1459,8 @@ export const FEATURES_DATA = {
     ],
     features: [
       'Role-Adaptive UI Morphing: Dynamic interface rendering based on JWT authenticated staff role permissions.',
-      'Waiter Mode & Guest Insights: Visual floor plan table selector, digital catalog ordering, Waiter Call alert banners, and Customer 360° Guest Insights.',
-      'Cashier Mode: Portable billing terminal with QR Scanner, Pay-by-QR Payment Links, Coupons, Loyalty Redemption, Gift Card Issuance, station Register Shift bar (Cash In/Out, Drawer Summary & Z-Reports), and thermal printer sync.',
+      'Waiter Mode & Guest Insights: Visual floor plan table selector, digital catalog ordering, sold-by-weight item entry (kg, g, lb), Waiter Call alert banners, and Customer 360° Guest Insight Strip & Customer Search.',
+      'Cashier Mode & Mobile Stock Counts (v4.0.7): Portable billing terminal with Camera Barcode Scanner, Quick-Assign unmapped barcodes, Physical Stock Count List & Camera Scan with offline sync queue, Pay-by-QR Payment Links, Coupons, Loyalty Redemption, Gift Card Issuance, station Register Shift bar (Cash In/Out, Drawer Summary & Z-Reports), and thermal printer sync.',
       'Built-In Employee HRMS: Mobile Time Clock check-in/out, My Schedule & Shift Swaps, and downloadable My Payslips.',
       'Head Chef & Line Chef Modes: Kitchen queue management with preparation timing alerts, station bottleneck tracking, and 1-tap item bumping to "Ready" status.',
       'Host / Greeter Mode: Create and manage table reservations with visual Floor Plan Picker, reservation deposit tracking, and seating allocation.',
@@ -1498,10 +1502,10 @@ export const FEATURES_DATA = {
       { title: 'Direct Customer Reviews & Feedback', desc: 'Collect verified star ratings and photo feedback directly to safeguard your online reputation.' }
     ],
     features: [
-      'Multi-Channel Ordering: Unified support for Dine-In QR ordering (via built-in QR Scanner), Curbside Takeaway, and Scheduled Home Delivery.',
+      'Multi-Channel Ordering: Unified support for Dine-In QR ordering (via built-in QR Scanner), Curbside Takeaway, and Scheduled Home Delivery with Weight Selector (kg/g/lb).',
       'HomeMenuShowcase & Showcase Details: Curated homepage carousels for featured menus, categories, dishes, combos, and deals.',
       'Dedicated CartScreen & Checkout: Floating cart bar, centralized tax breakdown, Coupons, Membership Perks, Loyalty Redemptions, Gift Cards, Cashback Wallet, and online Gateway Checkout.',
-      'Digital Membership Cards & Rewards Wallet: View active VIP memberships, PDF membership invoices, reward points balances, and gift card wallet balances.',
+      'Post-Order Bill Settlement & Wallets: Settle unpaid active dine-in/QR bills anytime via OrderPayBillModal, view Gift Card QR details, Digital Membership Cards, and Cashback Wallet ledgers.',
       'Live Step-by-Step Order Tracker: Real-time visual progress timeline keeping diners informed at every preparation stage, plus digital invoice export.',
       'Digital Table Reservation Engine: Diners pick tables via Floor Plan Picker, pay optional reservation deposits, and receive instant confirmation.',
       'Multiple Saved Delivery Addresses & Dish Reviews: Store Home/Work pins and rate individual menu dishes with comments and photos.'
@@ -1842,8 +1846,8 @@ export const FEATURES_DATA = {
       'Visual Interactive Menu Showcase: Rich photo menus categorized by courses, complete with dietary badges (Vegan, Halal, Gluten-Free) and spice levels.',
       'Multi-Step Modifier & Add-on Customizer: Guests customize dishes with sauces, toppings, portion sizes, preparation temperatures, and cooking notes.',
       'Homepage Showcases & Deals Filtering: Curate highlighted carousels for Chef Specials, Category Spotlights, Combo Meal Bundles, and Unlimited Buffets with timezone-aware deal filtering.',
-      'Coupons, Loyalty, Memberships, Gift Cards & Cashback: Diners apply Coupons, redeem Loyalty points, use Membership VIP perks, purchase/redeem Gift Cards, and spend Cashback Wallet balances at checkout.',
-      'Online Table Booking with Floor Plan Picker & Deposits: Self-service table booking with visual seat selection, configurable reservation deposits, and instant confirmation.',
+      'Coupons, Loyalty, Memberships, Gift Cards & Cashback: Diners apply Coupons, redeem Loyalty points, use Membership VIP perks, purchase/redeem Gift Cards, and spend Cashback Wallet balances with full wallet ledger history.',
+      'Online Table Booking & Post-Order Bill Pay: Self-service table booking with visual Floor Plan Picker and deposits, plus OrderPayBillModal to pay unpaid active dine-in/QR orders directly from Order Details.',
       'Online Gateway Checkout & Live 5-Stage Tracker: Pay via Stripe, Razorpay, or PayPal and track orders in real time from Placed → Delivered.',
       'Digital Tax Invoice Generation: 1-click download of beautifully styled, branded HTML/PDF tax invoices for orders and memberships.',
       'Promotional Banners & Newsletter Subscribers: Manage hero banners, announcement bars, and direct email subscriber campaigns from the Owner Panel.',
@@ -2033,13 +2037,13 @@ export const FEATURES_DATA = {
     ],
     features: [
       'Triple Gateway Support: Pre-integrated with Stripe, Razorpay, and PayPal with modular gateway activation controls.',
-      'Customer Online Checkout & Reservation Deposits: Accept online payments for delivery/takeaway/QR orders, Gift Card purchases, and Table Reservation deposits.',
+      'Customer Online Checkout, Post-Order Bill Settlement & Deposits: Accept online payments for delivery/takeaway/QR orders, settle unpaid active dine-in or QR bills anytime via Order Details (Website & Customer App), sell Gift Cards, and collect Table Reservation deposits.',
       'Pay-by-QR Payment Links in Employee App: Cashiers generate instant Pay-by-QR links at the table or counter for seamless contactless diner settlement.',
       'Owner Self-Purchase Portal: Restaurant owners browse subscription tiers, select monthly or yearly billing, and complete checkout in seconds.',
       'Modular Addon Purchases: Purchase additional branch licenses and premium modules without contacting sales.',
       'Dynamic Currency Support: Automatically formats currency symbols, decimal separators, and thousands separators based on venue configuration.',
       'Automated Invoice & Billing History: Generates downloadable PDF invoices with tax breakdown and transaction reference numbers upon payment.',
-      'Split-Tender POS Billing: Cashiers can settle bills across Cash, Credit Card, UPI, Gift Cards, and Cashback Wallet balances.',
+      'Split-Tender POS Billing: Cashiers can split single transactions across Gift Cards, Cashback Wallet balances, Cash, Credit Card, and UPI in one checkout flow with DiscountSummary breakdowns.',
       'Promotional Coupon & Loyalty Validation: Real-time discount calculation alongside Gateway Transactions Reports for full payment reconciliation.',
       'Secure Webhook Reconciliation: Automated background webhook processing confirms payments, reservations, and subscriptions immediately.'
     ],
@@ -2274,7 +2278,7 @@ export const FEATURES_DATA = {
     ],
     features: [
       'Shift Templates & Weekly Shift Scheduler across all restaurant branches',
-      'Mobile Time Clock attendance tracking with Owner Web Attendance Timesheets',
+      'Mobile Time Clock & Shared POS Terminal PIN Clock: Staff clock in/out from the Employee Mobile App or directly at a shared counter POS terminal (PosTimeClockModal) with paid/unpaid break tracking.',
       'Employee Leave Request & Shift Swap management with approval workflows',
       'Configurable Employee Pay Profiles supporting hourly and salaried structures',
       'Automated Payroll Runs with itemized Employee Payslip generation (viewable in Employee App My Payslips)',
@@ -2397,6 +2401,114 @@ export const FEATURES_DATA = {
       { question: 'Can gift cards be issued and redeemed right at the POS counter?', answer: 'Yes. Staff can issue new gift cards and redeem balances directly from Owner Web POS and the Employee Cashier App.' },
       { question: 'How are gift cards secured against unauthorized use?', answer: 'Every gift card uses a hashed card code and HMAC-signed QR token for fast, verified redemption at POS and online.' },
       { question: 'How do Cashback Wallet rules work?', answer: 'You can award percentage or fixed cashback into a guest’s wallet based on eligible order spend, restrict rules to Happy Hours or First Orders only, and let guests spend wallet balances on future orders.' }
+    ],
+    ctaText: 'Start Free 14-Day Trial',
+    ctaLink: '/signup'
+  },
+  'barcode-scale-labels': {
+    id: 'barcode-scale-labels',
+    badge: 'Barcodes, Scale & Labels',
+    title: 'Barcode Scanning, Scale Barcodes, Tare Weight & Label Studio',
+    metaTitle: 'Restaurant POS Barcode Scanning, Weight Scale & Label Studio | SavoryOps',
+    metaDescription: 'Accelerate checkout and prep with USB & camera barcode scanning, EAN-13 weight/price scale barcodes, tare-weight selling (kg/g/lb), and thermal/ZPL Barcode Label Studio.',
+    primaryKeyword: 'Restaurant POS Barcode and Label Printing',
+    secondaryKeywords: [
+      'pos barcode scanner restaurant',
+      'ean 13 weighing scale barcode pos',
+      'tare weight food selling pos',
+      'zpl thermal barcode label printing'
+    ],
+    h1: 'POS Barcode Scanning, Scale Barcodes, Weight Selling & Label Studio',
+    subtitle: 'Scan retail/packaged items via USB HID or camera, parse EAN-13 weighing scale labels, sell by net tare weight (kg/g/lb), and print custom thermal or ZPL labels.',
+    overview: 'Modern cafes, bakeries, delis, gourmet markets, and multi-concept restaurants sell both made-to-order dishes and packaged or weighed goods. SavoryOps unifies barcode scanning and weight selling directly inside Owner POS, Employee App, Customer Website, Customer App, and Inventory—complete with a built-in Barcode Label Studio supporting thermal templates, ZPL network printers, and Bluetooth label printing.',
+    benefits: [
+      { title: 'USB HID & Cross-Browser Camera Scanning', desc: 'Scan primary and multi-pack barcodes using countertop USB scanners or device cameras with ZXing WASM fallback.' },
+      { title: 'EAN-13 Weighing Scale Integration', desc: 'Automatically parse weight-embedded and price-embedded EAN-13 scale barcodes straight into the POS cart.' },
+      { title: 'Gross & Tare Weight Selling (kg / g / lb)', desc: 'Sell items by weight with quick presets and tare deduction in POS, Employee App, Customer App, and Website.' },
+      { title: 'Barcode Label Studio', desc: 'Design and print 40×30mm, 50×25mm, 58×40mm, and 100×50mm thermal labels via Browser Print, ZPL Network Printers, or Bluetooth.' }
+    ],
+    features: [
+      'Primary & Multi-Pack Barcodes for both Menu Items and Raw Ingredients, plus 1-click Quick-Assign unmapped barcodes at POS',
+      'EAN-13 Weighing Scale Barcode Parser supporting weight-embedded and price-embedded PLU labels',
+      'Sold-by-Weight modal (PosWeightModal / WeightEntryModal / WeightSelector) with gross weight, tare deduction, and kg/g/lb presets',
+      'Barcode Label Studio Modal with 4 thermal/ZPL label templates, prep metadata lines, ZPL download/network dispatch, and Bluetooth printing'
+    ],
+    faqs: [
+      { question: 'Do I need special hardware to scan barcodes in SavoryOps POS?', answer: 'No. SavoryOps works with standard USB HID barcode scanners as well as built-in tablet or laptop cameras using BarcodeDetector and ZXing WASM.' },
+      { question: 'Does SavoryOps support items sold by weight like deli meats, bakery goods, or seafood?', answer: 'Yes. Menu items can be configured as sold-by-weight in kg, g, or lb with tare weight deduction at POS and weight selectors on Customer App and Website.' },
+      { question: 'What printers work with the Barcode Label Studio?', answer: 'You can print via standard browser thermal drivers, export or send ZPL directly to network label printers, or print wirelessly over Bluetooth.' }
+    ],
+    ctaText: 'Start Free 14-Day Trial',
+    ctaLink: '/signup'
+  },
+  'physical-stock-counts': {
+    id: 'physical-stock-counts',
+    badge: 'Inventory Audits',
+    title: 'Physical Inventory Stock Counts & Mobile Camera Auditing',
+    metaTitle: 'Restaurant Physical Stock Count & Barcode Audit Software | SavoryOps',
+    metaDescription: 'Conduct blind or standard physical stock counts with USB or offline-capable mobile camera barcode scanning, variance cost audits, manager approvals, and Excel/PDF exports.',
+    primaryKeyword: 'Restaurant Physical Stock Count Software',
+    secondaryKeywords: [
+      'restaurant physical inventory count',
+      'blind stock count restaurant',
+      'mobile barcode stock take app',
+      'inventory variance approval workflow'
+    ],
+    h1: 'Physical Inventory Stock Counts & Offline Mobile Auditing',
+    subtitle: 'Run fast, accurate branch stock takes from Owner Web or the Employee App—with blind count mode, camera barcode scanning, offline queuing, and variance approvals.',
+    overview: 'Manual clipboard stock takes slow down closing teams and hide costly inventory shrinkage. SavoryOps Physical Stock Counts turn shelf audits into structured sessions: managers create branch stock counts in Owner Web, optionally enable blind-count permissions so staff cannot see expected stock, count items via USB scanners or the Employee App camera scanner (even offline in walk-in freezers), and submit sessions for variance review and automatic stock ledger posting.',
+    benefits: [
+      { title: 'Blind Count Anti-Guessing Controls', desc: 'Hide expected stock quantities from counters based on granular HRMS permissions for honest physical audits.' },
+      { title: 'Mobile Camera Scan + Offline Queue', desc: 'Staff scan ingredient and pack barcodes in storerooms or walk-in coolers on the Employee App with offline queue sync.' },
+      { title: 'Variance Cost & Approval Workflow', desc: 'Review counted vs. expected quantities and net variance cost before approving and posting adjustments to the Stock Ledger.' },
+      { title: 'Full Export & Audit Trail', desc: 'Export completed stock count variance sheets to CSV, Excel, or PDF with timestamped actor logs.' }
+    ],
+    features: [
+      'Create Stock Count Sessions by branch and category with Draft, In-Progress, Pending Approval, Completed, and Cancelled states',
+      'Granular permission enforcement (inventory_stock_count, approve_stock_count, view_expected_stock_in_count)',
+      'USB HID barcode scanning in Owner Web StockCountSession and mobile camera barcode scanning with offline queue in Employee App',
+      'Automatic variance quantity & variance cost calculation with 1-click approval posting to inventory stock balances'
+    ],
+    faqs: [
+      { question: 'Can staff count stock inside walk-in freezers or storerooms without Wi-Fi?', answer: 'Yes. The Employee App Stock Count Scan Screen queues scanned counts locally offline and syncs them cleanly once connectivity returns.' },
+      { question: 'What is blind count mode in SavoryOps?', answer: 'When a staff member does not have the "view expected stock in count" permission, expected quantities and variances remain hidden during counting so audits stay unbiased.' },
+      { question: 'Do approved stock counts update inventory levels automatically?', answer: 'Yes. Approving a submitted stock count session posts the physical variances directly to your branch Stock Ledger and ingredient balances.' }
+    ],
+    ctaText: 'Explore Inventory Management',
+    ctaLink: '/features/inventory-management'
+  },
+  'customer-360-crm': {
+    id: 'customer-360-crm',
+    badge: 'Guest Intelligence & CRM',
+    title: 'Customer 360° Profiles, Guest Insights & Timeline CRM',
+    metaTitle: 'Restaurant Customer 360 Profile & Guest CRM Software | SavoryOps',
+    metaDescription: 'View every guest’s orders, reservations, memberships, reviews, loyalty points, gift cards, and cashback wallet in one Customer 360° Profile with live Employee App Guest Insights.',
+    primaryKeyword: 'Restaurant Customer 360 CRM',
+    secondaryKeywords: [
+      'restaurant customer 360 profile',
+      'restaurant guest insights crm',
+      'diner dietary allergy tags',
+      'restaurant vip guest tracking'
+    ],
+    h1: 'Customer 360° Profiles, Live Staff Guest Insights & Timeline CRM',
+    subtitle: 'Unify every diner’s orders, reservations, memberships, reviews, loyalty points, gift cards, and cashback wallet into one profile—plus live Guest Insight Strips for staff.',
+    overview: 'Deliver personalized hospitality at every visit without switching tabs or guessing guest preferences. The SavoryOps Customer 360° Profile aggregates lifetime spend, channel preferences, VIP and dietary/allergy tags, and a filterable chronological timeline across Orders, Reservations, Memberships, Reviews, Rewards, Gift Cards, and Wallets—with 1-click PDF export in Owner Web and a live GuestInsightStrip inside the Employee Mobile App.',
+    benefits: [
+      { title: 'Complete 360° Diner Timeline', desc: 'Filter a guest’s entire history across Orders, Reservations, Memberships, Reviews, Rewards, Gift Cards, and Cashback Wallet.' },
+      { title: 'VIP & Dietary Allergy Tagging', desc: 'Tag guests as VIP, Corporate, Regular, or flag Nut, Gluten, Dairy, Vegan, and Shellfish preferences.' },
+      { title: 'Live Staff Guest Insight Strip', desc: 'Waiters and cashiers see guest loyalty points, active membership perks, and wallet info right during order taking.' },
+      { title: '1-Click Customer 360° PDF Export', desc: 'Download a formatted Customer 360° summary dossier for corporate accounts or VIP relationship management.' }
+    ],
+    features: [
+      'Unified Customer 360° Profile in Owner Web with paginated multi-module timeline tabs and channel breakdowns',
+      'Preset & custom VIP/dietary tags (VIP, Regular, Corporate, Nut Allergy, Gluten Free, Vegan, Halal, etc.)',
+      'Live GuestInsightStrip & Customer Search inside SavoryOps Employee App for Waiter and Cashier flows',
+      '1-click Customer 360° PDF dossier generator for executive and hospitality review'
+    ],
+    faqs: [
+      { question: 'What information appears inside a Customer 360° Profile?', answer: 'It brings together total spend, order counts, channel split, VIP & dietary tags, and a filterable timeline of Orders, Reservations, Memberships, Reviews, Rewards, Gift Cards, and Cashback Wallet activity.' },
+      { question: 'Can front-of-house staff see guest insights while taking an order?', answer: 'Yes. Waiters and cashiers see a compact Guest Insight Strip in the Employee Mobile App and POS when a customer is selected or looked up by phone.' },
+      { question: 'Can I export a customer’s 360° profile as a PDF?', answer: 'Yes. Owner Web includes a 1-click Customer 360° PDF export directly from the guest profile header.' }
     ],
     ctaText: 'Start Free 14-Day Trial',
     ctaLink: '/signup'

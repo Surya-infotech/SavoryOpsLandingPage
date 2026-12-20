@@ -26,6 +26,9 @@ import {
   AccessTime as OperatingHoursIcon,
   Insights as HeatmapIcon,
   LocalOffer as DealsIcon,
+  QrCodeScanner as BarcodeIcon,
+  FactCheck as StockCountIcon,
+  ContactPage as Customer360Icon,
 } from '@mui/icons-material';
 import { Box, Card, CardContent, Chip, Container, Grid, Typography, Tabs, Tab } from '@mui/material';
 import { useEffect, useState } from 'react';
@@ -202,6 +205,30 @@ const RECENTLY_SHIPPED_FEATURES = [
     link: '/features/gift-cards-cashback',
     icon: <CardGiftcardIcon sx={{ fontSize: 24 }} />,
     color: '#8b5cf6'
+  },
+  {
+    title: 'Barcodes, Scale & Label Studio',
+    subtitle: 'USB/Camera Scan & Tare Weight',
+    description: 'Scan primary/pack barcodes, parse EAN-13 scale labels, sell by net tare weight (kg/g/lb), and print thermal/ZPL/Bluetooth labels.',
+    link: '/features/barcode-scale-labels',
+    icon: <BarcodeIcon sx={{ fontSize: 24 }} />,
+    color: '#06b6d4'
+  },
+  {
+    title: 'Physical Stock Counts',
+    subtitle: 'Blind Audits & Offline Camera',
+    description: 'Branch stock count sessions with blind-count permissions, variance approvals, USB scanning, and offline mobile camera counting in Employee App.',
+    link: '/features/physical-stock-counts',
+    icon: <StockCountIcon sx={{ fontSize: 24 }} />,
+    color: '#10b981'
+  },
+  {
+    title: 'Customer 360° & Guest Insights',
+    subtitle: 'Unified Timeline & Post-Order Bill Pay',
+    description: 'Full guest 360° timelines with PDF export, VIP/allergy tags, live Employee App Guest Insights, and online OrderPayBillModal bill settlement.',
+    link: '/features/customer-360-crm',
+    icon: <Customer360Icon sx={{ fontSize: 24 }} />,
+    color: '#ec4899'
   }
 ];
 

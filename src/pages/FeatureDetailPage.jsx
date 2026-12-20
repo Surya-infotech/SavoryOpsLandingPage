@@ -133,7 +133,20 @@ const ALIAS_MAP = {
   giftcards: 'gift-cards-cashback',
   cashback: 'gift-cards-cashback',
   wallet: 'gift-cards-cashback',
-  'gift_cards_cashback': 'gift-cards-cashback'
+  'gift_cards_cashback': 'gift-cards-cashback',
+  barcodes: 'barcode-scale-labels',
+  'barcode-scanner': 'barcode-scale-labels',
+  'label-studio': 'barcode-scale-labels',
+  'weight-selling': 'barcode-scale-labels',
+  'barcode_scale_labels': 'barcode-scale-labels',
+  'stock-counts': 'physical-stock-counts',
+  'stock-count': 'physical-stock-counts',
+  'blind-stock-count': 'physical-stock-counts',
+  'physical_stock_counts': 'physical-stock-counts',
+  'customer-360': 'customer-360-crm',
+  crm: 'customer-360-crm',
+  'guest-insights': 'customer-360-crm',
+  'customer_360_crm': 'customer-360-crm'
 };
 
 const FEATURE_IMAGE_MAP = {
@@ -265,6 +278,12 @@ const FEATURE_IMAGE_MAP = {
   'loyalty_rewards': '/images/order-types/quick-order.jpg',
   'gift-cards-cashback': '/images/order-types/pickup.jpg',
   'gift_cards_cashback': '/images/order-types/pickup.jpg',
+  'barcode-scale-labels': '/images/features/pos-system.jpg',
+  'barcode_scale_labels': '/images/features/pos-system.jpg',
+  'physical-stock-counts': '/images/features/inventory-management.jpg',
+  'physical_stock_counts': '/images/features/inventory-management.jpg',
+  'customer-360-crm': '/images/features/staff-management.jpg',
+  'customer_360_crm': '/images/features/staff-management.jpg',
 };
 
 const FeatureDetailPage = () => {
