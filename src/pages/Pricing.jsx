@@ -1,7 +1,6 @@
 import {
   AddCircleOutline as AddCircleOutlineIcon,
   CheckCircle as CheckCircleIcon,
-  CheckCircleOutline as CheckCircleOutlineIcon,
   Close as CloseIcon,
   ExtensionOutlined as ExtensionOutlinedIcon,
   ScheduleOutlined as ScheduleOutlinedIcon,
@@ -287,15 +286,19 @@ const Pricing = () => {
                 <article key={index} className="plan-card loading">
                   <div className="plan-card-inner">
                     <header className="plan-card-hero">
-                      <div className="plan-price-row">
-                        <div className="plan-price">
-                          <span className="plan-amount shimmer-block" />
-                        </div>
-                      </div>
                       <div className="plan-title-duration-row">
                         <span className="shimmer-block shimmer-title" />
                       </div>
+                      <div className="plan-price-row">
+                        <div className="plan-price">
+                          <span className="plan-amount shimmer-block shimmer-price" />
+                        </div>
+                      </div>
                     </header>
+                    <div className="plan-capacity-grid">
+                      <div className="plan-capacity-pill shimmer-block shimmer-pill" />
+                      <div className="plan-capacity-pill shimmer-block shimmer-pill" />
+                    </div>
                   </div>
                 </article>
               ))
@@ -305,8 +308,13 @@ const Pricing = () => {
                 const { originalPrice, finalPrice, hasDiscount } = getPlanPricing(plan);
                 const isPopular = Boolean(plan.ismostpopular);
                 const durationText = formatDuration(plan);
-                const limits = getPlanLimits(plan);
-                const enabledModules = getEnabledModules(plan);
+                const capacityLimits = getPlanLimits(plan).filter((l) => {
+                  const val = l.limit?.toString().trim();
+                  return val && val !== '-' && val !== '0';
+                });
+                const enabledModuleKeys = new Set(
+                  getEnabledModules(plan).map((mod) => mod.key.toLowerCase()),
+                );
 
                 return (
                   <article
@@ -315,6 +323,21 @@ const Pricing = () => {
                   >
                     <div className="plan-card-inner">
                       <header className="plan-card-hero">
+                        <div className="plan-title-duration-row">
+                          <h3 className="plan-card-title">
+                            {plan.planname || '-'}
+                          </h3>
+                          {isPopular && (
+                            <span className="plan-popular-badge">
+                              <StarRoundedIcon
+                                className="plan-title-star-icon"
+                                aria-hidden
+                              />
+                              Popular
+                            </span>
+                          )}
+                        </div>
+
                         <div className="plan-price-row">
                           <div className="plan-price">
                             {plan.price ? (
@@ -326,6 +349,15 @@ const Pricing = () => {
                                     true,
                                   )}
                                 </span>
+                                {durationText && (
+                                  <span className="plan-card-duration">
+                                    <ScheduleOutlinedIcon
+                                      className="plan-card-inline-icon"
+                                      aria-hidden
+                                    />
+                                    {durationText}
+                                  </span>
+                                )}
                                 {hasDiscount && (
                                   <span className="original-price">
                                     {formatCurrency(originalPrice, currency, true)}
@@ -333,9 +365,20 @@ const Pricing = () => {
                                 )}
                               </>
                             ) : (
-                              <span className="plan-amount plan-amount--free">
-                                Free
-                              </span>
+                              <>
+                                <span className="plan-amount plan-amount--free">
+                                  Free
+                                </span>
+                                {durationText && (
+                                  <span className="plan-card-duration">
+                                    <ScheduleOutlinedIcon
+                                      className="plan-card-inline-icon"
+                                      aria-hidden
+                                    />
+                                    {durationText}
+                                  </span>
+                                )}
+                              </>
                             )}
                             {hasDiscount && (
                               <span className="plan-discount-chip">
@@ -346,66 +389,70 @@ const Pricing = () => {
                             )}
                           </div>
                         </div>
-
-                        <div className="plan-title-duration-row">
-                          <h3 className="plan-card-title">
-                            {isPopular && (
-                              <StarRoundedIcon
-                                className="plan-title-star-icon"
-                                aria-hidden
-                              />
-                            )}
-                            {plan.planname || '-'}
-                          </h3>
-                          {durationText && (
-                            <span className="plan-card-duration">
-                              <ScheduleOutlinedIcon
-                                className="plan-card-inline-icon"
-                                aria-hidden
-                              />
-                              {durationText}
-                            </span>
-                          )}
-                        </div>
                       </header>
 
-                      <section className="plan-limits">
-                        <div className="plan-limits-list">
-                          {limits.map((limit, limitIndex) => (
-                            <div key={`limit-${limitIndex}`} className="plan-limit-row">
-                              <div className="plan-limit-label">
-                                <CheckCircleOutlineIcon
-                                  className="plan-limit-icon"
-                                  aria-hidden
-                                />
-                                <span>
-                                  <strong>{limit.limit}</strong> {limit.page}
-                                </span>
-                              </div>
-                            </div>
-                          ))}
-                          {enabledModules.map((mod, modIndex) => (
-                            <div key={`mod-${modIndex}`} className="plan-limit-row">
-                              <div className="plan-limit-label">
-                                <CheckCircleOutlineIcon
-                                  className="plan-limit-icon"
-                                  aria-hidden
-                                />
-                                <span>{mod.label}</span>
-                              </div>
+                      {capacityLimits.length > 0 && (
+                        <div className="plan-capacity-grid">
+                          {capacityLimits.map((limit, limitIndex) => (
+                            <div
+                              key={`${limit.page}-${limitIndex}`}
+                              className="plan-capacity-pill"
+                            >
+                              <span className="plan-capacity-value">
+                                {limit.limit}
+                              </span>
+                              <span className="plan-capacity-label">
+                                {limit.page}
+                              </span>
                             </div>
                           ))}
                         </div>
-                      </section>
+                      )}
+
+                      {COMPARISON_MODULE_DEFS.length > 0 && (
+                        <section className="plan-limits">
+                          <div className="plan-limits-header">
+                            <span>Included Modules</span>
+                          </div>
+                          <ul className="plan-limits-list">
+                            {COMPARISON_MODULE_DEFS.map((module) => {
+                              const isIncluded = enabledModuleKeys.has(module.key.toLowerCase());
+                              return (
+                                <li
+                                  key={module.key}
+                                  className={`plan-limit-row ${isIncluded ? 'is-included' : 'is-excluded'}`}
+                                >
+                                  <span className="plan-limit-label">
+                                    {isIncluded ? (
+                                      <CheckCircleIcon
+                                        className="plan-limit-icon"
+                                        aria-hidden
+                                      />
+                                    ) : (
+                                      <CloseIcon
+                                        className="plan-limit-icon plan-limit-icon--excluded"
+                                        aria-hidden
+                                      />
+                                    )}
+                                    {module.name}
+                                  </span>
+                                </li>
+                              );
+                            })}
+                          </ul>
+                        </section>
+                      )}
                     </div>
 
-                    <button
-                      type="button"
-                      className="select-plan-btn"
-                      onClick={handlePlanButtonClick}
-                    >
-                      Select Plan
-                    </button>
+                    <div className="plan-card-footer">
+                      <button
+                        type="button"
+                        className="select-plan-btn"
+                        onClick={handlePlanButtonClick}
+                      >
+                        Select Plan
+                      </button>
+                    </div>
                   </article>
                 );
               })
@@ -425,7 +472,7 @@ const Pricing = () => {
                 Available Add-ons
               </h3>
               <p className="plan-addons-subtitle">
-                Enhance your plan with powerful add-ons tailored to your restaurant's needs
+                Enhance your plan with powerful add-ons tailored to your restaurant&apos;s needs
               </p>
             </div>
 
@@ -451,7 +498,10 @@ const Pricing = () => {
                       : [];
 
                   return (
-                    <article key={addonId} className="addon-card">
+                    <article
+                      key={addonId}
+                      className={`addon-card ${isLimitAddon ? 'is-limit' : 'is-module'}`}
+                    >
                       <div className="addon-card-inner">
                         <header className="addon-card-hero">
                           <div className="addon-card-top-row">
@@ -476,26 +526,29 @@ const Pricing = () => {
                                 </>
                               )}
                             </span>
-                          </div>
 
-                          <div className="addon-price-row">
-                            <div className="addon-price">
-                              <span className="addon-amount">
-                                {formatCurrency(
-                                  addon.price,
-                                  currency,
-                                  true,
-                                )}
-                              </span>
-                              <span className="addon-period">
-                                / {durationText}
-                              </span>
-                            </div>
+                            <span className="addon-duration-chip">
+                              <ScheduleOutlinedIcon
+                                className="addon-duration-icon"
+                                aria-hidden
+                              />
+                              {durationText}
+                            </span>
                           </div>
 
                           <h4 className="addon-card-title">
                             {addon.addonname || '-'}
                           </h4>
+
+                          <div className="addon-price-row">
+                            <span className="addon-amount">
+                              {formatCurrency(
+                                addon.price,
+                                currency,
+                                true,
+                              )}
+                            </span>
+                          </div>
                         </header>
 
                         <section className="addon-card-body">
@@ -515,7 +568,7 @@ const Pricing = () => {
                               </p>
                             </div>
                           ) : (
-                            <div className="addon-modules-box">
+                            <div className="addon-modules-section">
                               <div className="addon-modules-title">
                                 Included Modules
                               </div>
@@ -526,7 +579,7 @@ const Pricing = () => {
                                       key={mod.key}
                                       className="addon-module-item"
                                     >
-                                      <CheckCircleOutlineIcon
+                                      <CheckCircleIcon
                                         className="addon-module-icon"
                                         aria-hidden
                                       />
@@ -567,9 +620,11 @@ const Pricing = () => {
                   <thead>
                     <tr>
                       <th className="comparison-feature-col">
-                        <span className="comparison-header-label">
-                          Features
-                        </span>
+                        <div className="comparison-feature-col-inner">
+                          <span className="comparison-header-label">
+                            Features
+                          </span>
+                        </div>
                       </th>
                       {filteredPlans.map((plan) => {
                         const planId = plan._id || plan.id;
@@ -588,15 +643,17 @@ const Pricing = () => {
                             className={`comparison-plan-col${isPopular ? ' is-popular' : ''}`}
                           >
                             <div className="comparison-plan-header-content">
-                              {isPopular && (
-                                <span className="comparison-popular-badge">
-                                  <StarRoundedIcon
-                                    className="comparison-star-icon"
-                                    aria-hidden
-                                  />
-                                  Popular
-                                </span>
-                              )}
+                              <div className="comparison-plan-badge-slot">
+                                {isPopular && (
+                                  <span className="comparison-popular-badge">
+                                    <StarRoundedIcon
+                                      className="comparison-star-icon"
+                                      aria-hidden
+                                    />
+                                    Popular
+                                  </span>
+                                )}
+                              </div>
                               <h4 className="comparison-plan-title">
                                 {plan.planname || 'Plan'}
                               </h4>
@@ -610,8 +667,17 @@ const Pricing = () => {
                                         true,
                                       )}
                                     </span>
+                                    {hasDiscount && (
+                                      <span className="comparison-original-price">
+                                        {formatCurrency(originalPrice, currency, true)}
+                                      </span>
+                                    )}
                                     <span className="comparison-plan-period">
-                                      / {planDurationText}
+                                      <ScheduleOutlinedIcon
+                                        className="comparison-period-icon"
+                                        aria-hidden
+                                      />
+                                      {planDurationText}
                                     </span>
                                   </>
                                 ) : (
