@@ -78,5 +78,7 @@
   "cancel": "İptal",
   "warning": "Uyarı",
   "okgotit": "Tamam, Anladım",
-  "emailidplaceholder": "E-posta adresinizi girin"
+  "emailidplaceholder": "E-posta adresinizi girin",
+  "close": "Kapat",
+  "passwordLengthRange": "Şifre 8-14 karakter olmalıdır"
 }

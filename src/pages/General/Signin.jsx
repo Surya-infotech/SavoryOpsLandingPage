@@ -505,8 +505,8 @@ const OwnerLogin = () => {
 
     return (<>
         <SEOHead
-            title={`Sign In | ${softwareName || 'SavoryOps'} Cloud POS & Restaurant OS`}
-            description={`Sign in to ${softwareName || 'SavoryOps'} Cloud Management Portal. Access your restaurant POS billing, kitchen orders, inventory, staff shifts, and branch analytics.`}
+            title={`Sign In | ${softwareName} Cloud POS & Restaurant OS`}
+            description={`Sign in to ${softwareName} Cloud Management Portal. Access your restaurant POS billing, kitchen orders, inventory, staff shifts, and branch analytics.`}
             canonicalUrl="https://website.savoryops.com/signin"
             keywords={[
                 "SavoryOps signin",
@@ -528,7 +528,7 @@ const OwnerLogin = () => {
                         type="button"
                         className="modal-close-btn"
                         onClick={handleCloseForgotPassword}
-                        aria-label="Close"
+                        aria-label={translations.close}
                     >
                         &times;
                     </button>

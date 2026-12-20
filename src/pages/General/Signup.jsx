@@ -266,8 +266,8 @@ const OwnerSignUp = () => {
 
     return (<>
         <SEOHead
-            title={`Sign Up | Create Your ${softwareName || 'SavoryOps'} Account`}
-            description={`Start your free trial with ${softwareName || 'SavoryOps'}. Register your restaurant and get access to cloud POS, KDS, inventory tracking, and tableside ordering.`}
+            title={`Sign Up | Create Your ${softwareName} Account`}
+            description={`Start your free trial with ${softwareName}. Register your restaurant and get access to cloud POS, KDS, inventory tracking, and tableside ordering.`}
             canonicalUrl="https://website.savoryops.com/signup"
             keywords={["SavoryOps signup", "register restaurant POS", "free POS trial", "cloud restaurant OS"]}
             primaryKeyword="Sign Up"
@@ -369,7 +369,9 @@ const OwnerSignUp = () => {
                                                 <span className={`password-hint ${password.length > 14 ? 'invalid' : 'warning'}`}>
                                                     {password.length > 14
                                                         ? translations.passwordLengthError
-                                                        : `Password must be 8-14 characters (${password.length}/8)`
+                                                        : (translations.passwordLengthRange
+                                                            ? `${translations.passwordLengthRange} (${password.length}/8)`
+                                                            : '')
                                                     }
                                                 </span>
                                             </div>

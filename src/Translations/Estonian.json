@@ -78,5 +78,7 @@
   "cancel": "Tühista",
   "warning": "Hoiatus",
   "okgotit": "Hästi, sain aru",
-  "emailidplaceholder": "Sisestage oma e-posti aadress"
+  "emailidplaceholder": "Sisestage oma e-posti aadress",
+  "close": "Sulge",
+  "passwordLengthRange": "Parool peab olema 8–14 tähemärki"
 }

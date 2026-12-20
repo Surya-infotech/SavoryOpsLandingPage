@@ -78,5 +78,7 @@
   "demoManagerNotConfigured": "Anmeldedaten für Demo-Manager sind nicht konfiguriert.",
   "demoManagerTitle": "Direkt als Demo-Restaurantmanager anmelden",
   "demoOwnerTitle": "Direkt als Demo-Restaurantinhaber anmelden",
-  "demoSuperAdminTitle": "Weiterleitung zum Super-Admin-Bereich"
+  "demoSuperAdminTitle": "Weiterleitung zum Super-Admin-Bereich",
+  "close": "Schließen",
+  "passwordLengthRange": "Das Passwort muss 8–14 Zeichen lang sein"
 }

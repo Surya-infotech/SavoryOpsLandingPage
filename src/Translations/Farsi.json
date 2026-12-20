@@ -78,5 +78,7 @@
   "cancel": "لغو",
   "warning": "هشدار",
   "okgotit": "متوجه شدم",
-  "emailidplaceholder": "ایمیل خود را وارد کنید"
+  "emailidplaceholder": "ایمیل خود را وارد کنید",
+  "close": "بستن",
+  "passwordLengthRange": "رمز عبور باید ۸ تا ۱۴ کاراکتر باشد"
 }

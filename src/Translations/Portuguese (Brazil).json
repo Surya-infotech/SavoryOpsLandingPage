@@ -78,5 +78,7 @@
   "cancel": "Cancelar",
   "warning": "Aviso",
   "okgotit": "OK, entendi",
-  "emailidplaceholder": "Digite seu e-mail"
+  "emailidplaceholder": "Digite seu e-mail",
+  "close": "Fechar",
+  "passwordLengthRange": "A senha deve ter de 8 a 14 caracteres"
 }

@@ -28,7 +28,7 @@ const WarningModal = ({ message, onClose, title }) => {
                     type="button" 
                     className="warning-modal-close-btn" 
                     onClick={onClose} 
-                    aria-label="Close"
+                    aria-label={translations?.close}
                 >
                     &times;
                 </button>

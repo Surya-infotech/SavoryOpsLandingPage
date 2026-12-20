@@ -78,5 +78,7 @@
   "cancel": "取消",
   "warning": "警告",
   "okgotit": "好的，明白了",
-  "emailidplaceholder": "输入您的电子邮箱"
+  "emailidplaceholder": "输入您的电子邮箱",
+  "close": "关闭",
+  "passwordLengthRange": "密码必须为 8-14 个字符"
 }

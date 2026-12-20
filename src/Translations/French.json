@@ -78,5 +78,7 @@
   "demoManagerNotConfigured": "Les identifiants du responsable de démonstration ne sont pas configurés.",
   "demoManagerTitle": "Se connecter directement en tant que responsable de restaurant de démonstration",
   "demoOwnerTitle": "Se connecter directement en tant que propriétaire de restaurant de démonstration",
-  "demoSuperAdminTitle": "Rediriger vers le panneau de super administration"
+  "demoSuperAdminTitle": "Rediriger vers le panneau de super administration",
+  "close": "Fermer",
+  "passwordLengthRange": "Le mot de passe doit contenir 8 à 14 caractères"
 }
