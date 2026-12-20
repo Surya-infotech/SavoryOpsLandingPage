@@ -662,9 +662,7 @@
       position: relative;
       z-index: 1;
 
-      .btn-primary,
-      .btn-cta,
-      .btn-white-action {
+      .btn-cta {
         display: inline-flex;
         align-items: center;
         justify-content: center;
@@ -689,9 +687,7 @@
         }
       }
 
-      .btn-secondary,
-      .btn-cta-secondary,
-      .btn-outline-white {
+      .btn-cta-secondary {
         display: inline-flex;
         align-items: center;
         justify-content: center;
