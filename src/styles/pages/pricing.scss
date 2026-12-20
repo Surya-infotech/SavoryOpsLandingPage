@@ -218,21 +218,21 @@
 
   .plan-price {
     display: flex;
-    align-items: baseline;
+    align-items: center;
     flex-wrap: wrap;
-    gap: 8px 10px;
+    gap: 6px 8px;
   }
 
   .plan-amount {
-    font-size: 2.05rem;
+    font-size: 1.55rem;
     font-weight: 800;
-    line-height: 1.05;
+    line-height: 1.1;
     letter-spacing: -0.025em;
     font-variant-numeric: tabular-nums;
     color: var(--primary-color);
 
     &--free {
-      font-size: 1.65rem;
+      font-size: 1.4rem;
     }
   }
 
@@ -504,7 +504,7 @@
     }
 
     .plan-amount {
-      font-size: 1.75rem;
+      font-size: 1.45rem;
     }
   }
 }
