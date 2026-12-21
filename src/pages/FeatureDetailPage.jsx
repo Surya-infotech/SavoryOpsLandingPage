@@ -146,7 +146,12 @@ const ALIAS_MAP = {
   'customer-360': 'customer-360-crm',
   crm: 'customer-360-crm',
   'guest-insights': 'customer-360-crm',
-  'customer_360_crm': 'customer-360-crm'
+  'customer_360_crm': 'customer-360-crm',
+  ai: 'ai-assistant-copilot',
+  'ai-assistant': 'ai-assistant-copilot',
+  'ai-copilot': 'ai-assistant-copilot',
+  'ai-insights': 'ai-assistant-copilot',
+  'ai_assistant_copilot': 'ai-assistant-copilot'
 };
 
 const FEATURE_IMAGE_MAP = {
@@ -284,6 +289,8 @@ const FEATURE_IMAGE_MAP = {
   'physical_stock_counts': '/images/features/inventory-management.jpg',
   'customer-360-crm': '/images/features/staff-management.jpg',
   'customer_360_crm': '/images/features/staff-management.jpg',
+  'ai-assistant-copilot': '/images/features/reports-analytics.jpg',
+  'ai_assistant_copilot': '/images/features/reports-analytics.jpg',
 };
 
 const FeatureDetailPage = () => {

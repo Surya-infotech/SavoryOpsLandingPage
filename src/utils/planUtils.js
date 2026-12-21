@@ -98,6 +98,7 @@ const MODULE_DISPLAY_NAMES = {
   giftcards: 'Gift Cards',
   cashback: 'Cashback & Wallet',
   tablereservation: 'Table Reservation',
+  aiassistant: 'AI Assistant & Copilot',
 };
 
 /**
@@ -248,4 +249,5 @@ export const COMPARISON_MODULE_DEFS = [
   { key: 'giftcards', name: 'Gift Cards' },
   { key: 'cashback', name: 'Cashback & Wallet' },
   { key: 'tablereservation', name: 'Table Reservation' },
+  { key: 'aiassistant', name: 'AI Assistant & Copilot' },
 ];

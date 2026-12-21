@@ -8,7 +8,6 @@ import {
   DevicesOther as DevicesOtherIcon,
   EmojiEvents as RewardsIcon,
   Groups as GroupsIcon,
-  Inventory2 as Inventory2Icon,
   Language as LanguageIcon,
   MenuBook as MenuBookIcon,
   NotificationsActive as PushNotificationIcon,
@@ -29,6 +28,7 @@ import {
   QrCodeScanner as BarcodeIcon,
   FactCheck as StockCountIcon,
   ContactPage as Customer360Icon,
+  AutoAwesome as AiIcon,
 } from '@mui/icons-material';
 import { Box, Card, CardContent, Chip, Container, Grid, Typography, Tabs, Tab } from '@mui/material';
 import { useEffect, useState } from 'react';
@@ -229,17 +229,18 @@ const RECENTLY_SHIPPED_FEATURES = [
     link: '/features/customer-360-crm',
     icon: <Customer360Icon sx={{ fontSize: 24 }} />,
     color: '#ec4899'
+  },
+  {
+    title: 'AI Assistant & Operations Copilot',
+    subtitle: 'Forecasts, Copywriter & Smart Search',
+    description: 'Branch-aware AI Copilot Drawer, AI Insights Hub (Reorder, Demand, Anomaly, Menu & Staffing insights with 1-click PO draft), AI Menu & Campaign Copywriter, POS AI Upsells, and Customer AI Smart Search.',
+    link: '/features/ai-assistant-copilot',
+    icon: <AiIcon sx={{ fontSize: 24 }} />,
+    color: '#6366f1'
   }
 ];
 
 const UPCOMING_ROADMAP = [
-  {
-    title: 'AI Predictive Inventory',
-    subtitle: 'Smart Demand Prediction',
-    description: 'AI-driven ingredient demand forecasting using machine learning based on historical sales velocity, holiday reservations, and weather patterns.',
-    icon: <Inventory2Icon sx={{ fontSize: 24 }} />,
-    color: 'var(--primary-color)'
-  },
   {
     title: 'IoT Kitchen Sensors',
     subtitle: 'Smart Cold Storage Telemetry',

@@ -61,6 +61,7 @@ export const FEATURES_DATA = {
       'Inter-Branch & Commissary Stock Transfers: Dispatch ingredients from central commissary kitchens to satellite outlets with transfer status tracking and receiving verification.',
       'Stock Adjustments & Wastage Audits: Log prep burns, expiration losses, and kitchen waste with dedicated reason codes.',
       'Physical Stock Count Sessions & Mobile Scanning: Run blind or standard stock counts with variance cost audits, manager approvals, USB barcode scanning, and offline-capable mobile camera counting.',
+      'AI Reorder Forecasts & 1-Click PO Drafting: Generate predictive restock recommendations in the AI Insights Hub and prefill supplier Purchase Orders in a single click.',
       'Ingredient Barcodes & Label Studio: Assign primary and multi-pack barcodes to raw ingredients and print thermal/ZPL/Bluetooth prep labels.',
       'Units of Measurement (UOM) & Conversions: Configure base measurement units (kg, g, L, ml, pcs, dozens, packs) with automated conversion ratios.',
       'Ingredient Categorization: Organize raw materials into clear categories like Produce, Meats, Dairy, Spices, Bakery, Dry Stores, and Packaging.',
@@ -293,7 +294,7 @@ export const FEATURES_DATA = {
     features: [
       'Interactive visual dining room layout with color-coded seating timers and POS Terminal PIN Time Clock',
       'USB HID & Camera Barcode Scanning, EAN-13 Weight/Price Scale Barcodes, Quick-Assign Barcodes & Sold-by-Weight Tare Modal',
-      'In-cart Coupon, Loyalty, Gift Card & Cashback Wallet split-payment checkout alongside station Register Shift Z-Reports',
+      'Zero-Latency AI Upsell Pairings (Frequently Paired suggestions in POS Cart Sidebar), In-cart Coupon, Loyalty, Gift Card & Cashback Wallet split-payment checkout alongside Register Shift Z-Reports',
       'Universal printer compatibility (USB, Ethernet LAN, Wi-Fi, and Bluetooth thermal ESC/POS & label printers)'
     ],
     faqs: [
@@ -392,6 +393,7 @@ export const FEATURES_DATA = {
     features: [
       'Drag-and-drop category and item sorting for fast cashier navigation',
       'Sold-by-weight item configuration (kg, g, lb) with tare support and primary/multi-pack item barcodes',
+      'AI Menu Description Writer: Generate appetizing dish descriptions directly inside Add/Edit Item in your selected language',
       'Built-in Barcode Label Studio for printing thermal (40×30mm to 100×50mm), ZPL, and Bluetooth item labels',
       'Allergen declarations and high-resolution photo uploads for QR menus',
       'Time-based menu scheduling (Breakfast, Lunch, Dinner, Happy Hour)',
@@ -1286,6 +1288,7 @@ export const FEATURES_DATA = {
       'Business-level or Multi-Branch scoping with branch-timezone start/end validity dates and automatic deactivation on expiry or exhaustion',
       'Unlimited or Limited total usage caps, Per-Customer redemption limits, and Show-on-Frontend visibility toggle',
       'One-tap Available Coupons drawer & manual code entry across Website (CouponBox), Customer App, Owner POS, and Employee Cashier App',
+      'AI Campaign Copywriter: Generate promo headlines, SMS, WhatsApp, email copy, and coupon ideas directly inside Coupon & Marketing screens',
       'Order Redemption & Release audit logs (auto-releasing redeemed counts when orders are cancelled) plus dedicated Coupon Usage Reports and CSV/PDF/Excel exports',
       'Included in flexible subscription plans with instant module activation across your restaurant branches'
     ],
@@ -1459,8 +1462,8 @@ export const FEATURES_DATA = {
     ],
     features: [
       'Role-Adaptive UI Morphing: Dynamic interface rendering based on JWT authenticated staff role permissions.',
-      'Waiter Mode & Guest Insights: Visual floor plan table selector, digital catalog ordering, sold-by-weight item entry (kg, g, lb), Waiter Call alert banners, and Customer 360° Guest Insight Strip & Customer Search.',
-      'Cashier Mode & Mobile Stock Counts (v4.0.7): Portable billing terminal with Camera Barcode Scanner, Quick-Assign unmapped barcodes, Physical Stock Count List & Camera Scan with offline sync queue, Pay-by-QR Payment Links, Coupons, Loyalty Redemption, Gift Card Issuance, station Register Shift bar (Cash In/Out, Drawer Summary & Z-Reports), and thermal printer sync.',
+      'Waiter Mode & Guest Insights: Visual floor plan table selector, digital catalog ordering, sold-by-weight item entry (kg, g, lb), AI Upsell Strip pairings, Waiter Call alert banners, and Customer 360° Guest Insight Strip & Customer Search.',
+      'Cashier Mode & Mobile Stock Counts (v4.0.8): Portable billing terminal with AI Upsell Strip item recommendations, Camera Barcode Scanner, Quick-Assign unmapped barcodes, Physical Stock Count List & Camera Scan with offline sync queue, Pay-by-QR Payment Links, Coupons, Loyalty Redemption, Gift Card Issuance, station Register Shift bar (Cash In/Out, Drawer Summary & Z-Reports), and thermal printer sync.',
       'Built-In Employee HRMS: Mobile Time Clock check-in/out, My Schedule & Shift Swaps, and downloadable My Payslips.',
       'Head Chef & Line Chef Modes: Kitchen queue management with preparation timing alerts, station bottleneck tracking, and 1-tap item bumping to "Ready" status.',
       'Host / Greeter Mode: Create and manage table reservations with visual Floor Plan Picker, reservation deposit tracking, and seating allocation.',
@@ -1502,9 +1505,9 @@ export const FEATURES_DATA = {
       { title: 'Direct Customer Reviews & Feedback', desc: 'Collect verified star ratings and photo feedback directly to safeguard your online reputation.' }
     ],
     features: [
-      'Multi-Channel Ordering: Unified support for Dine-In QR ordering (via built-in QR Scanner), Curbside Takeaway, and Scheduled Home Delivery with Weight Selector (kg/g/lb).',
+      'Multi-Channel Ordering & AI Smart Search (v4.0.8): Unified support for Dine-In QR ordering (via built-in QR Scanner), Curbside Takeaway, Scheduled Home Delivery with Weight Selector (kg/g/lb), and natural-language AI Smart Dish Search.',
       'HomeMenuShowcase & Showcase Details: Curated homepage carousels for featured menus, categories, dishes, combos, and deals.',
-      'Dedicated CartScreen & Checkout: Floating cart bar, centralized tax breakdown, Coupons, Membership Perks, Loyalty Redemptions, Gift Cards, Cashback Wallet, and online Gateway Checkout.',
+      'Dedicated CartScreen, AI Pairings & Checkout: Floating cart bar, AI Cart Recommendations ("Frequently Paired"), operating status banners, centralized tax breakdown, Coupons, Membership Perks, Loyalty Redemptions, Gift Cards, Cashback Wallet, and online Gateway Checkout.',
       'Post-Order Bill Settlement & Wallets: Settle unpaid active dine-in/QR bills anytime via OrderPayBillModal, view Gift Card QR details, Digital Membership Cards, and Cashback Wallet ledgers.',
       'Live Step-by-Step Order Tracker: Real-time visual progress timeline keeping diners informed at every preparation stage, plus digital invoice export.',
       'Digital Table Reservation Engine: Diners pick tables via Floor Plan Picker, pay optional reservation deposits, and receive instant confirmation.',
@@ -1587,7 +1590,7 @@ export const FEATURES_DATA = {
       'Popularity Index Benchmarking: Compares individual dish sales volume against category average sales velocity.',
       'Price Elasticity Simulation: Test hypothetical price adjustments and review projected impact on category profitability.',
       'Category-Wise Menu Auditing: Filter the matrix by Appetizers, Entrees, Cocktails, and Desserts for focused optimization.',
-      'Actionable Server Recommendation Prompts: Suggest top high-margin dishes for waitstaff to recommend table-side.'
+      'AI Menu Optimization & Copilot Guidance: Receive automated AI menu optimization alerts and launch the AI Copilot from the report to explore price and margin improvements.'
     ],
     faqs: [
       { question: 'What is the BCG Menu Engineering Matrix?', answer: 'The BCG Menu Engineering Matrix is a proven hospitality framework that evaluates menu items based on two key metrics: Profitability (Contribution Margin) and Popularity (Sales Volume). It groups dishes into Stars (High Profit, High Sales), Plowhorses (Low Profit, High Sales), Puzzles (High Profit, Low Sales), and Dogs (Low Profit, Low Sales).' },
@@ -1843,7 +1846,7 @@ export const FEATURES_DATA = {
     features: [
       'Dedicated Brand Storefront Architecture: Fully isolated web portal engineered specifically for your restaurant with zero marketplace distractions.',
       'Direct Multi-Channel Ordering: Diners choose between Doorstep Delivery (with saved addresses & pins), Takeaway Pickup, or Contactless Dine-In ordering.',
-      'Visual Interactive Menu Showcase: Rich photo menus categorized by courses, complete with dietary badges (Vegan, Halal, Gluten-Free) and spice levels.',
+      'Visual Interactive Menu & AI Smart Search: Rich photo menus categorized by courses with dietary badges (Vegan, Halal, Gluten-Free), spice levels, natural-language AI Smart Search, and AI Cart Pairing suggestions.',
       'Multi-Step Modifier & Add-on Customizer: Guests customize dishes with sauces, toppings, portion sizes, preparation temperatures, and cooking notes.',
       'Homepage Showcases & Deals Filtering: Curate highlighted carousels for Chef Specials, Category Spotlights, Combo Meal Bundles, and Unlimited Buffets with timezone-aware deal filtering.',
       'Coupons, Loyalty, Memberships, Gift Cards & Cashback: Diners apply Coupons, redeem Loyalty points, use Membership VIP perks, purchase/redeem Gift Cards, and spend Cashback Wallet balances with full wallet ledger history.',
@@ -2277,7 +2280,8 @@ export const FEATURES_DATA = {
       { title: 'Automated Payroll & Digital Payslips', desc: 'Calculate pay runs from attendance timesheets and pay profiles, and deliver itemized payslips directly to the Employee App.' }
     ],
     features: [
-      'Shift Templates & Weekly Shift Scheduler across all restaurant branches',
+      'Shift Templates & Weekly Shift Scheduler across all restaurant branches with automated coverage visibility',
+      'AI Staffing Plan Recommendations: Get AI-generated peak-hour staffing suggestions alongside shift rosters',
       'Mobile Time Clock & Shared POS Terminal PIN Clock: Staff clock in/out from the Employee Mobile App or directly at a shared counter POS terminal (PosTimeClockModal) with paid/unpaid break tracking.',
       'Employee Leave Request & Shift Swap management with approval workflows',
       'Configurable Employee Pay Profiles supporting hourly and salaried structures',
@@ -2512,5 +2516,46 @@ export const FEATURES_DATA = {
     ],
     ctaText: 'Start Free 14-Day Trial',
     ctaLink: '/signup'
+  },
+  'ai-assistant-copilot': {
+    id: 'ai-assistant-copilot',
+    badge: 'AI Copilot & Predictive Intelligence',
+    title: 'AI Operations Copilot, Insights Hub & Smart Diner Discovery',
+    metaTitle: 'Restaurant AI Assistant, Copilot & Demand Forecasting | SavoryOps',
+    metaDescription: 'Run smarter restaurants with SavoryOps AI Assistant: conversational Operations Copilot, Reorder & Demand Forecasts, Anomaly Alerts, AI Menu & Campaign Copywriter, POS AI Upsells, and Customer AI Smart Search.',
+    primaryKeyword: 'Restaurant AI Assistant and Copilot',
+    secondaryKeywords: [
+      'restaurant ai copilot',
+      'ai demand forecasting restaurant',
+      'ai inventory reorder suggestions',
+      'ai menu copywriter',
+      'restaurant ai upsell',
+      'ai menu smart search'
+    ],
+    h1: 'AI Operations Copilot, Predictive Insights Hub & Smart Guest Discovery',
+    subtitle: 'Empower restaurant owners with an interactive Operations Copilot, predictive Reorder & Demand forecasts, Anomaly alerts, generative Menu/Campaign Copywriters, POS AI Upsells, and AI Smart Dish Search.',
+    overview: 'Restaurateurs juggle sales trends, ingredient par levels, staffing schedules, and marketing campaigns across every branch. The SavoryOps AI Assistant & Copilot module embeds practical hospitality intelligence across the entire ecosystem: ask your branch-aware AI Copilot natural-language operational questions in Owner Web, inspect the AI Insights Hub for Reorder Suggestions (with 1-click prefilled Purchase Orders), Demand Forecasts, Anomaly Alerts, Menu Optimization, and Staffing Plans, auto-write dish descriptions & marketing campaign copy, boost tickets with zero-latency POS & Employee App AI upsell pairings, and delight diners with AI Smart Dish Search on your Website and Mobile App.',
+    benefits: [
+      { title: 'Conversational Operations Copilot', desc: 'Chat with a branch- and fiscal-year-aware AI Copilot drawer in Owner Web with persistent session history and quick operational prompts.' },
+      { title: '1-Click PO Drafting from Forecasts', desc: 'Turn AI Reorder Forecasts directly into prefilled supplier Purchase Orders without manual data re-entry.' },
+      { title: 'Higher Check Averages via AI Upsells', desc: 'Surface zero-latency "Frequently Paired" dish add-ons right inside Owner POS and Employee App Waiter/Cashier carts.' },
+      { title: 'Generative Menu & Marketing Copy', desc: 'Create localized dish descriptions in Add/Edit Item and multi-channel Promo/SMS/WhatsApp/Email campaign copy from Coupon & Marketing screens.' }
+    ],
+    features: [
+      'AI Copilot Drawer in Owner Web with saved multi-turn chat sessions, branch context awareness, and quick operational prompts',
+      'AI Insights Hub covering Reorder Forecasts, Demand Forecasts, Anomaly Alerts, Menu Optimization, and Staffing Plans with severity & status tracking',
+      '1-Click Draft Purchase Order creation directly from AI Reorder Suggestion cards',
+      'Generative AI Menu Content Writer (Add/Edit Item) and AI Campaign Copywriter (promo headlines, SMS, WhatsApp & email copy)',
+      'Zero-latency AI Item Pairing & Upsell Strip inside Owner POS Cart Sidebar and SavoryOps Employee App (v4.0.8) Waiter & Cashier carts',
+      'Natural-language AI Smart Dish Search ("veg starters under 250") and AI Cart Recommendations on Dedicated Customer Website and Customer Mobile App (v4.0.8)',
+      'Included as a modular capability in SavoryOps subscription plans and add-ons with per-plan AI controls'
+    ],
+    faqs: [
+      { question: 'What can the SavoryOps AI Copilot Drawer answer?', answer: 'The AI Copilot answers branch- and fiscal-year-scoped questions across daily sales performance, top/low-margin dishes, inventory restock priorities, kitchen speeds, ratings, and operational anomalies, while saving your chat history.' },
+      { question: 'How do AI Reorder Forecasts connect to purchasing?', answer: 'Inside the AI Insights Hub, Reorder Suggestion cards include a 1-click action that drafts a prefilled supplier Purchase Order with suggested quantities right in Owner Web.' },
+      { question: 'How do diners and cashiers experience AI features?', answer: 'Diners can search menus using conversational queries via AI Smart Dish Search and view AI Cart Recommendations on the Website and Customer App (v4.0.8), while cashiers and waiters see Frequently Paired AI Upsell chips in POS and Employee App (v4.0.8).' }
+    ],
+    ctaText: 'View Pricing & Plans',
+    ctaLink: '/pricing'
   }
 };

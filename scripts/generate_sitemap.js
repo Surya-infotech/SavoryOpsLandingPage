@@ -66,6 +66,7 @@ function getRouteMetadata(route) {
     '/features/barcode-scale-labels',
     '/features/physical-stock-counts',
     '/features/customer-360-crm',
+    '/features/ai-assistant-copilot',
     '/features/floor-plan-management',
     '/features/multi-tenant-architecture',
     '/features/advanced-reports',

@@ -35,16 +35,16 @@ const SYSTEM_MODULES = [
     badge: 'Operations Command Center',
     icon: <StorefrontIcon />,
     targetRoles: ['Restaurant Owners', 'General Managers', 'F&B Directors', 'Store Accountants'],
-    headline: 'Multi-Station POS, Register Shifts, Live CFD, KOT Routing & 40+ Reports',
+    headline: 'Multi-Station POS, AI Copilot & Insights, CFD, KOT Routing & 40+ Reports',
     description:
-      'The primary command center for daily restaurant operations and multi-branch control. Manage multi-station POS with USB/camera barcode & scale scanning, tare-weight items, Label Studio, split-tender checkout, POS PIN Time Clock, Physical Stock Counts, Customer 360° Profiles, HRMS payroll, Loyalty, Gift Cards, Cashback, and 40+ reports.',
+      'The primary command center for daily restaurant operations and multi-branch control. Features AI Operations Copilot & Insights Hub (Reorder/Demand Forecasts, Anomaly Alerts & 1-click PO drafts), AI Menu & Campaign Copywriter, multi-station POS with barcode & scale scanning, AI upsell pairings, tare-weight items, Label Studio, split-tender checkout, POS PIN Time Clock, Physical Stock Counts, Customer 360° Profiles, HRMS shifts & payroll, and 40+ reports.',
     keyCapabilities: [
-      'POS Barcode & Scale Scanning, Tare-Weight Selling, Label Studio (Thermal/ZPL/Bluetooth) & PIN Time Clock',
+      'AI Copilot Drawer, Insights Hub (Reorder/Demand/Staffing/Anomaly) & AI Menu/Campaign Copywriter',
+      'POS Barcode & Scale Scanning, AI Upsell Strip, Tare-Weight Selling, Label Studio & PIN Time Clock',
       'Split-Tender Checkout (Gift Card, Cashback Wallet, Cash, Card, Gateway) & Register Shift Z-Reports',
       'Physical Inventory Stock Counts (Blind Counts & Variance Approvals) + Recipe BOM Inventory',
-      'Built-In HRMS (Shift Templates, Scheduling, Attendance Timesheets, Leave & Payroll Runs)',
-      'Customer 360° Profiles (PDF Export), Memberships, Loyalty Rewards, Gift Cards & Cashback Rules',
-      '40+ Executive Reports (Sales, P&L, Coupon Usage, Gateway, Loyalty, Gift Card Liability & Cashback)'
+      'Built-In HRMS (Shift Templates, Weekly Scheduler, Attendance Timesheets, Leave & Payroll Runs)',
+      'Customer 360° Profiles (PDF Export), Memberships, Loyalty Rewards, Gift Cards & Cashback Rules'
     ],
     primaryLink: '/features/pos-system',
     primaryLinkText: 'Explore POS & Operations',
@@ -59,10 +59,11 @@ const SYSTEM_MODULES = [
     badge: 'Turnkey Online Storefront',
     icon: <LanguageIcon />,
     targetRoles: ['Online Diners', 'Takeout Guests', 'Table Booking Customers', 'Brand Visitors'],
-    headline: 'Commission-Free Storefront, Loyalty, Gift Cards, QR Waiter Call & Bookings',
+    headline: 'Commission-Free AI Storefront, Loyalty, Gift Cards, QR Waiter Call & Bookings',
     description:
-      'A standalone, white-labeled customer web portal hosted on custom subdomains or domains. Diners browse dynamic homepage menu showcases, redeem Coupons, Loyalty Rewards, Membership Perks, Gift Cards & Cashback Wallets, pay online or book tables with deposits, call waiters in 1 tap, and download PDF invoices.',
+      'A standalone, white-labeled customer web portal hosted on custom subdomains or domains. Diners use AI Natural-Language Dish Search and AI Cart Pairing Recommendations, browse dynamic menu showcases, redeem Coupons, Loyalty Rewards, Membership Perks, Gift Cards & Cashback Wallets, pay online or book tables with deposits, call waiters in 1 tap, and download PDF invoices.',
     keyCapabilities: [
+      'AI Smart Menu Search ("veg starters under 250") & AI Cart Pairing Recommendations',
       'Dynamic Homepage Menu Showcases & Deals Filtering (Menus, Categories, Items, Combos & Unlimited Meals)',
       'Weight-Based Item Ordering, CouponBox, Loyalty, Membership Perks, Gift Cards & Cashback Wallet Checkout',
       'QR Table Call Waiter (60s Cooldown), Add More Items & Post-Order Bill Pay (OrderPayBillModal)',
@@ -78,16 +79,16 @@ const SYSTEM_MODULES = [
   },
   {
     id: 'employee-app',
-    name: '6-in-1 Adaptive Staff Mobile App (v4.0.7)',
+    name: '6-in-1 Adaptive Staff Mobile App (v4.0.8)',
     tabLabel: 'Employee App',
     badge: 'Multi-Role Staff Terminal',
     icon: <PhoneIphoneIcon />,
     targetRoles: ['Waiters', 'Cashiers', 'Line Chefs', 'Head Chefs', 'Hosts', 'Delivery Drivers'],
-    headline: '6-in-1 Staff App with Stock Counts, Barcode/Weight POS, Pay-by-QR & HRMS',
+    headline: '6-in-1 Staff App with AI Upsells, Stock Counts, Barcode/Weight POS & HRMS',
     description:
-      'One universal native mobile app that dynamically morphs across 6 staff roles—featuring mobile Camera Barcode & Physical Stock Count scanning (with offline queue), Cashier Register Shift Bar, Weight Entry, Pay-by-QR links, Coupons, Rewards, Gift Cards & Cashback checkout, live Guest Insights, Host Reservations, and built-in HRMS Time Clock, Schedule & Payslips.',
+      'One universal native mobile app that dynamically morphs across 6 staff roles—featuring AI Upsell Strip dish pairings on Waiter & Cashier carts, mobile Camera Barcode & Physical Stock Count scanning (with offline queue), Cashier Register Shift Bar, Weight Entry, Pay-by-QR links, Coupons, Rewards, Gift Cards & Cashback checkout, live Guest Insights, Host Reservations, and built-in HRMS Time Clock, Schedule & Payslips.',
     keyCapabilities: [
-      'Cashier Mode: Shift Bar (Z-Reports), Camera Barcode & Weight Entry, Coupons, Rewards, Gift Cards, Cashback & Pay-by-QR',
+      'Cashier & Waiter Mode: AI Upsell Strip Pairings, Shift Bar (Z-Reports), Camera Barcode & Weight Entry, Coupons, Rewards, Gift Cards & Pay-by-QR',
       'Mobile Physical Stock Counts: Stock Count List & Camera Barcode Scan with Offline Queue Sync',
       'HRMS Self-Service: Time Clock Attendance, My Schedule & Shift Swaps, and My Payslips',
       'Waiter & Guest Insights: Live Call Alerts ("On My Way"), Customer Search & live Guest Insight Strip',
@@ -102,16 +103,16 @@ const SYSTEM_MODULES = [
   },
   {
     id: 'user-app',
-    name: 'Customer & Diner Mobile App (v4.0.7)',
+    name: 'Customer & Diner Mobile App (v4.0.8)',
     tabLabel: 'Customer App',
     badge: 'Native Diner Experience',
     icon: <QrCodeScannerIcon />,
     targetRoles: ['In-House Diners', 'Takeout Guests', 'Delivery Customers', 'Loyalty Members'],
-    headline: 'Menu Showcases, Weight Ordering, Wallets, Bill Pay & Live Tracking',
+    headline: 'AI Dish Search, Cart Pairings, Menu Showcases, Wallets & Live Tracking',
     description:
-      'Empower diners with contactless QR table ordering, 1-tap Call Waiter assistance, HomeMenuShowcase sections, Weight Selector ordering, CartScreen with Coupons, Membership Perks, Loyalty Rewards, Gift Card QR & Cashback Wallet, online gateway checkout & post-order Bill Pay (OrderPayBillModal), floor-plan table reservations, and real-time 5-stage order tracking.',
+      'Empower diners with AI-powered Natural-Language Smart Dish Search, AI Cart Recommendations, contactless QR table ordering, 1-tap Call Waiter assistance, HomeMenuShowcase sections, Weight Selector ordering, CartScreen with Coupons, Membership Perks, Loyalty Rewards, Gift Card QR & Cashback Wallet, online gateway checkout & post-order Bill Pay (OrderPayBillModal), floor-plan table reservations, and real-time 5-stage order tracking.',
     keyCapabilities: [
-      'HomeMenuShowcase & ShowcaseDetails for Featured Menus, Categories, Dishes & Weight-Sold Items',
+      'AI Smart Dish Search & AI Cart Recommendations alongside HomeMenuShowcase for Featured Menus, Categories & Weight Items',
       'CartScreen & Checkout: Coupons, Membership Perks, Loyalty Redemptions, Gift Cards & Cashback Wallet',
       'Digital Membership Cards, Gift Card QR Details, Cashback Wallet Ledger & Online Gateway Checkout',
       'QR Table Waiter Call (60s Cooldown), Floor-Plan Reservations & Post-Order Bill Pay (OrderPayBillModal)',

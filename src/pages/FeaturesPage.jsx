@@ -56,7 +56,8 @@ import {
   CardGiftcard as GiftCardIcon,
   QrCodeScanner as BarcodeIcon,
   FactCheck as StockCountIcon,
-  ContactPage as Customer360Icon
+  ContactPage as Customer360Icon,
+  AutoAwesome as AiIcon
 } from '@mui/icons-material';
 import {
   Box,
@@ -242,9 +243,9 @@ const DETAILED_FEATURES = [
     category: 'mobile-apps',
     icon: <PhoneIcon sx={ICON_SIZE} />,
     title: '6-in-1 Employee Mobile App',
-    subtitle: 'Universal Role-Adaptive App (v4.0.7)',
+    subtitle: 'Universal Role-Adaptive App (v4.0.8)',
     description:
-      '6 staff modes with Camera Barcode & Stock Count scanning (offline queue), Weight Entry, Pay-by-QR Links, Coupons, Rewards, Gift Cards, Guest Insights & HRMS Time Clock.'
+      '6 staff modes with AI Upsell Strip, Camera Barcode & Stock Count scanning (offline queue), Weight Entry, Pay-by-QR Links, Coupons, Rewards, Gift Cards, Guest Insights & HRMS Time Clock.'
   },
   {
     id: 'customer-mobile-app',
@@ -252,9 +253,9 @@ const DETAILED_FEATURES = [
     category: 'mobile-apps',
     icon: <MobileFriendlyIcon sx={ICON_SIZE} />,
     title: 'Customer Mobile App',
-    subtitle: 'Ordering, Loyalty & Wallets (v4.0.7)',
+    subtitle: 'AI Search, Ordering & Wallets (v4.0.8)',
     description:
-      'Commission-free ordering with HomeMenuShowcase, Weight Selector, Coupons, Membership Cards, Rewards, Gift Card QR & Cashback Wallet, and post-order Bill Pay.'
+      'Commission-free ordering with AI Smart Dish Search, AI Cart Recommendations, HomeMenuShowcase, Weight Selector, Coupons, Membership Cards, Rewards, Gift Card QR & Cashback Wallet, and post-order Bill Pay.'
   },
   {
     id: 'dedicated-restaurant-website',
@@ -262,9 +263,9 @@ const DETAILED_FEATURES = [
     category: 'mobile-apps',
     icon: <LanguageIcon sx={ICON_SIZE} />,
     title: 'Dedicated Restaurant Website',
-    subtitle: 'White-Label Online Storefront',
+    subtitle: 'White-Label AI Storefront',
     description:
-      'Dedicated storefront with direct ordering, Coupons, Membership Perks, Rewards, Gift Cards & Cashback, Floor-Plan Reservations, and active dine-in OrderPayBillModal.'
+      'Dedicated storefront with AI Smart Search & Cart Pairings, direct ordering, Coupons, Membership Perks, Rewards, Gift Cards & Cashback, Floor-Plan Reservations, and active dine-in OrderPayBillModal.'
   },
   {
     id: 'qr-code-scanning',
@@ -572,6 +573,16 @@ const DETAILED_FEATURES = [
     subtitle: 'Customizable Combo Builder',
     description:
       'Create multi-step combo packages, fixed-price family bundles, and lunch specials with automated ingredient recipe BOM depletion.'
+  },
+  {
+    id: 'ai-assistant-copilot',
+    priority: 30.8,
+    category: 'finance-reports',
+    icon: <AiIcon sx={ICON_SIZE} />,
+    title: 'AI Assistant & Copilot',
+    subtitle: 'Forecasts, Insights & Smart Search',
+    description:
+      'Branch-aware AI Copilot Drawer, Reorder/Demand/Staffing Insights Hub (1-click Purchase Orders), AI Menu & Campaign Copywriter, POS Upsells, and Customer AI Smart Search.'
   },
   {
     id: 'coupon',

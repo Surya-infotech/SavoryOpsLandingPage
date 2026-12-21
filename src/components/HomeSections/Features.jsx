@@ -43,6 +43,7 @@ import {
   QrCodeScanner as BarcodeIcon,
   FactCheck as StockCountIcon,
   ContactPage as Customer360Icon,
+  AutoAwesome as AiIcon,
 } from '@mui/icons-material';
 import { Box, Button, Card, CardContent, Chip, Container, Typography } from '@mui/material';
 import { useMemo } from 'react';
@@ -276,6 +277,14 @@ const FEATURES = [
   },
 
   // Tier 5: Revenue Growth & Customer Loyalty
+  {
+    id: 'ai-assistant-copilot',
+    priority: 19.5,
+    icon: <AiIcon />,
+    title: 'AI Assistant & Copilot',
+    description:
+      'Conversational Operations Copilot, Reorder & Demand Forecasts, Anomaly Alerts, AI Menu & Campaign Copywriter, POS Upsells, and Diner AI Smart Search.',
+  },
   {
     id: 'combo-unlimited-meal',
     priority: 20,
