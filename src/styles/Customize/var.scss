@@ -2,14 +2,12 @@
 $form_input_border_color: 1px solid #ccc;
 
 // Theme Colors
-$light-page_color: #f5f5f5;
 $light-text: black;
 $light-background_color: white;
 
 :root {
     --background-color: #{$light-background_color};
     --text-color: #{$light-text};
-    --page-color: #{$light-page_color};
     --form-input-color: #{$light-background_color};
     --border-color: grey !important;
 }
