@@ -135,17 +135,25 @@ const OwnerLogin = () => {
             const data = await response.json();
             if (response.ok) {
                 if (typeToUse === 'manager') {
-                    const token = data.Token || data.token;
+                    const handoffCode = data.handoffCode || data.owner?.handoffCode;
                     const ownerId = data.owner?.id;
                     const subdomain = data.owner?.subdomain;
                     const employeeId = data.employee?._id || data.employee?.id;
                     const successText = translations.signinsucessful;
-                    const subdomainUrl = `${host}://${subdomain}.${hosturl}/token-middleware?token=${token}&id=${ownerId}&employeeId=${employeeId}&userType=Manager&success=${encodeURIComponent(successText)}`;
+                    if (!handoffCode) {
+                        setFormError(translations.servererror);
+                        return;
+                    }
+                    const subdomainUrl = `${host}://${subdomain}.${hosturl}/token-middleware?code=${encodeURIComponent(handoffCode)}&id=${encodeURIComponent(ownerId)}&employeeId=${encodeURIComponent(employeeId || '')}&userType=Manager&success=${encodeURIComponent(successText)}`;
                     window.location.href = subdomainUrl;
                 } else {
-                    const { Token, id, subdomain } = data.owner;
+                    const { id, subdomain, handoffCode } = data.owner || {};
                     const successText = translations.signinsucessful;
-                    const subdomainUrl = `${host}://${subdomain}.${hosturl}/token-middleware?token=${Token}&id=${id}&userType=Owner&success=${encodeURIComponent(successText)}`;
+                    if (!handoffCode) {
+                        setFormError(translations.servererror);
+                        return;
+                    }
+                    const subdomainUrl = `${host}://${subdomain}.${hosturl}/token-middleware?code=${encodeURIComponent(handoffCode)}&id=${encodeURIComponent(id)}&userType=Owner&success=${encodeURIComponent(successText)}`;
                     window.location.href = subdomainUrl;
                 }
             } else {

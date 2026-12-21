@@ -254,10 +254,10 @@ const OwnerSignUp = () => {
     };
 
     const handleFinish = () => {
-        if (signupData && signupData.owner) {
-            const { token, id, subdomain } = signupData.owner;
+        if (signupData && signupData.owner && signupData.owner.handoffCode) {
+            const { id, subdomain, handoffCode } = signupData.owner;
             const successText = translations.signupsuccessful;
-            const subdomainUrl = `${host}://${subdomain}.${hosturl}/token-middleware?token=${token}&id=${id}&userType=Owner&success=${encodeURIComponent(successText)}`;
+            const subdomainUrl = `${host}://${subdomain}.${hosturl}/token-middleware?code=${encodeURIComponent(handoffCode)}&id=${encodeURIComponent(id)}&userType=Owner&success=${encodeURIComponent(successText)}`;
             window.location.href = subdomainUrl;
         } else {
             window.location.href = '/signin';
